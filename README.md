@@ -1,6 +1,103 @@
+# Hidayat Al-Quran — Verse Guidance in JSON
+
+The Arabic book **Hidayat Al-Quran Al-Karim** (هدايات القرآن الكريم), written by a team of specialists and published by Maalim Al-Tadabbur: 11,989 points of guidance and 2,254 word meanings, in 5,312 records that cover all 6,236 verses. The files are built from the book text by a script, and every verse is checked against the Madinah Mushaf.
+
+> [!NOTE]
+> The diacritics have not all been reviewed against the original yet, so small differences may remain.
+
+## Files
+
+| Path | Content |
+| --- | --- |
+| `json/hidayat-alquran.json` | The whole book, with the isti'adhah and the surah list |
+| `json/surahs/001.json` … `114.json` | The same records, one file per surah |
+| `json/corrections.json` | Printing errors: corrected, and awaiting approval |
+| `book/` | The transcribed book text (Markdown and Word) |
+| `sources/` | The mushaf text and the King Fahd Complex package, including its font |
+| `data/corrections.json` | Corrections the script applies |
+| `data/quote-review.json` | Quran quotes that differ in encoding or do not match the mushaf |
+| `schema.json` | JSON Schema, identical in the three book repositories |
+| `scripts/` | `build.py` builds the data, `check.py` checks it, `check_word.py` checks the Word file |
+
+The original PDF (144 MB) is over GitHub's file size limit, so it is not included.
+
+## Record
+
+```json
+{
+  "id": 5,
+  "reference": "1:5",
+  "ayahs": [
+    {
+      "ayah_key": "1:5",
+      "surah_number": 1,
+      "ayah_number": 5,
+      "text": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ",
+      "is_complete": true
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "إِيَّاكَ نَعۡبُدُ",
+      "meaning": "نَخصُّك وحدَك بالعبادة."
+    },
+    {
+      "word": "وَإِيَّاكَ نَسۡتَعِينُ",
+      "meaning": "لا نَستَعينُ في قَضاءِ حَوائجِنا إلا بكَ."
+    }
+  ],
+  "reflections": [
+    "…"
+  ],
+  "pages": [
+    1
+  ]
+}
+```
+
+- `reference`: one verse `"2:255"`, or a range `"78:14-16"`. Guidance shared by several verses is recorded once, under its range.
+- `is_complete`: `false` when the record covers part of a verse. This happens only in 2:282, which the book splits into five parts.
+- `word`: `null` when the meaning is for the whole verse. This happens in five places.
+- `pages`: printed page numbers, the same as the Madinah Mushaf pages. Add 12 for the PDF page.
+- `id`: a serial number inside this file only. Use `ayah_key` to link with other data.
+- Page numbers in `data/corrections.json` and in the `--- Page N ---` markers of the book text are PDF page numbers; `json/corrections.json` uses printed ones.
+
+## Quran text
+
+Hafs from Asim, Kufi verse numbering: King Fahd Complex text, version 3.0, obtained from [quran-text](https://github.com/quran-ws/quran-text). The source, version and SHA-256 fingerprints are at the head of each JSON data file. Display it with the font in `sources/UthmanicHafs-v-3.0.zip`; some marks may look wrong in other fonts.
+
+## Build and check
+
+```bash
+pip install jsonschema
+python scripts/build.py
+python scripts/check.py
+python scripts/check_word.py   # Word file against the book text; needs python-docx
+```
+
+Do not edit the JSON by hand: correct the book text or `data/corrections.json`, then rebuild.
+
+## Other books in the same format
+
+- [Afyaa Al-Wahy](https://github.com/kamalyaser31/afyaa-al-wahy-json)
+- [Messages from the Quran](https://github.com/kamalyaser31/quran-messages-book-json)
+
+## Reporting an error
+
+Open an issue with the printed page number or the verse number.
+
+## Developer
+
+**Kamal Yaser**
+
+- Email: [kamalyaser31@gmail.com](mailto:kamalyaser31@gmail.com)
+- Telegram: [kamalyaser31](https://t.me/kamalyaser31)
+
+---
+
 # هدايات القرآن الكريم — بيانات الكتاب بصيغة JSON
 
-هدايات كتاب **هدايات القرآن الكريم** (معالم التدبر) ومعاني كلماته، مرتبطة بأرقام الآيات ونص المصحف.
+كتاب **هدايات القرآن الكريم**، صياغة فريق من المتخصصين والباحثين ونشر «معالم التدبر»: 11,989 هداية و2,254 معنى كلمة، في 5,312 سجلًا تغطي آيات المصحف كلها (6,236 آية). يبني السكربت الملفات من نص الكتاب، وتُفحص كل آية على نص مصحف المدينة.
 
 > [!NOTE]
 > لم يُراجع التشكيل كله على الأصل بعد، فقد تبقى فيه فروق يسيرة.
@@ -17,7 +114,7 @@
 | `data/corrections.json` | التصحيحات التي يطبقها السكربت |
 | `data/quote-review.json` | اقتباسات قرآنية اختلف ترميزها أو لم تطابق المصحف |
 | `schema.json` | مخطط JSON Schema، وهو واحد في مستودعات الكتب الثلاثة |
-| `scripts/` | سكربت البناء وسكربت الفحص |
+| `scripts/` | `build.py` للبناء، و`check.py` للفحص، و`check_word.py` لفحص ملف Word |
 
 ملف PDF الأصلي (144 ميجابايت) أكبر من حد GitHub للملف الواحد، فليس في المستودع.
 
@@ -55,6 +152,7 @@
 }
 ```
 
+- **`reference`**: آية `"2:255"`، أو مدى آيات `"78:14-16"`.
 - **الهداية المشتركة بين آيات** تُسجَّل مرة واحدة بمداها، مثل `"78:14-16"`.
 - **`is_complete`**: تكون `false` إذا كان السجل لجزء من آية. وهذا في آية الدَّين (2:282) وحدها، فقد قسمها الكتاب خمسة أجزاء.
 - **`id`**: رقم تسلسلي داخل هذا الملف فقط. استخدم `ayah_key` للربط ببيانات أخرى.
@@ -79,3 +177,19 @@ python scripts/check_word.py   # ملف Word مقابل نص الكتاب، وي
 ```
 
 لا يُعدَّل JSON باليد: يُصحَّح نص الكتاب أو `data/corrections.json`، ثم يُعاد البناء. ويتأكد الفحص من أن كل آية موجودة بنص المصحف، ومن أن حروف المتن في JSON هي حروف الكتاب بلا زيادة ولا نقص.
+
+## كتب أخرى بالبنية نفسها
+
+- [أفياء الوحي](https://github.com/kamalyaser31/afyaa-al-wahy-json)
+- [رسائل من القرآن](https://github.com/kamalyaser31/quran-messages-book-json)
+
+## الإبلاغ عن خطأ
+
+افتح بلاغًا (Issue) واذكر رقم الصفحة المطبوع أو رقم الآية.
+
+## المطور
+
+**كمال ياسر**
+
+- البريد الإلكتروني: [kamalyaser31@gmail.com](mailto:kamalyaser31@gmail.com)
+- Telegram: [kamalyaser31](https://t.me/kamalyaser31)
