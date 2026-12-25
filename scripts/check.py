@@ -70,7 +70,13 @@ for r in records:
         check(text and text == text.strip() and not re.search(r"\*\*|\[\^|^- |--- Page|\[صورة|\[نص", text), f"بقايا تنسيق {r['reference']}: {text[:60]}")
         check(text.count("﴿") == text.count("﴾"), f"قوس قرآني غير مغلق {r['reference']}")
 
-# ٤. ملفات السور هي الملف المجمع نفسه
+# ٤. الرقم المطبوع للصفحة هو رقم صفحة المصحف المذكور في النص المفرغ
+tags = [(int(p), int(t)) for p, t in re.findall(r"--- Page (\d+) ---\s*\[صورة: صفحة المصحف ([٠-٩]+)", md)]
+check(tags == [(p + 12, p) for p in range(1, 605)], "أرقام الصفحات المطبوعة")
+pages = [p for r in records for p in r["pages"]]
+check(pages == sorted(pages) and set(pages) == set(range(1, 605)), "تسلسل أرقام الصفحات")
+
+# ٥. ملفات السور هي الملف المجمع نفسه
 split = []
 for s in book["surahs"]:
     data = json.loads((ROOT / "json" / "surahs" / f"{s['number']:03}.json").read_text(encoding="utf-8"))

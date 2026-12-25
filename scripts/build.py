@@ -13,7 +13,8 @@ QURAN = ROOT / "sources" / "hafs-v3.0.json"
 CORRECTIONS = ROOT / "data" / "corrections.json"
 OUT = ROOT / "json"
 
-FIRST_PAGE, LAST_PAGE = 13, 616  # متن الهدايات دون المقدمة والفهرس
+FIRST_PAGE, LAST_PAGE = 13, 616  # متن الهدايات دون المقدمة والفهرس، بترقيم ملف PDF
+PDF_OFFSET = 12  # الرقم المطبوع أسفل الصفحة (وهو رقم صفحة المصحف) = رقم صفحة PDF - 12
 WAQF = "ۖۗۘۙۚۛۜ۩۞"
 DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 NUMBERED = re.compile(r"\(\s*([٠-٩]+)\s*\)")
@@ -274,7 +275,7 @@ class Builder:
     def align(self, part, record, where):
         part = self.MODERN.get(part, part)
         found = self.quran.quote(part, record["surah"], record["range"])
-        info = {"reference": record["reference"], "page": record["pages"][0], "field": where, "text": part}
+        info = {"reference": record["reference"], "page": record["pages"][0] - PDF_OFFSET, "field": where, "text": part}
         if not found:
             self.unmatched.append(info)
             return part
@@ -315,7 +316,7 @@ class Builder:
             "meanings": [{"word": w and self.align(w, raw, "word"), "meaning": self.requote(m, raw, "meaning")}
                          for w, m in raw["meanings"]],
             "reflections": [self.requote(UNREADABLE.sub("", r), raw, "reflection") for r in raw["reflections"]],
-            "pages": raw["pages"],
+            "pages": [p - PDF_OFFSET for p in raw["pages"]],
         }
 
     def write(self):
@@ -340,7 +341,7 @@ class Builder:
             "text": raw["green"][0],
             "meanings": [{"word": w, "meaning": m} for w, m in raw["meanings"]],
             "reflections": [self.requote(r, raw, "reflection") for r in raw["reflections"]],
-            "pages": raw["pages"],
+            "pages": [p - PDF_OFFSET for p in raw["pages"]],
         }
         surahs = []
         (OUT / "surahs").mkdir(parents=True, exist_ok=True)
@@ -352,7 +353,9 @@ class Builder:
         dump(OUT / "hidayat-alquran.json",
              {"book": meta, "istiadha": istiadha, "surahs": surahs, "records": self.records})
         self.notes.sort(key=lambda n: n["page"])
-        dump(OUT / "corrections.json", {"applied": self.notes, "pending": self.corrections["pending"]})
+        dump(OUT / "corrections.json", {
+            kind: [{**n, "page": n["page"] - PDF_OFFSET} for n in notes]
+            for kind, notes in (("applied", self.notes), ("pending", self.corrections["pending"]))})
         dump(ROOT / "data" / "quote-review.json", {"unmatched": self.unmatched, "differs": self.differs})
 
 
