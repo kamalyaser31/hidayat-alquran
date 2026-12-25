@@ -63,12 +63,29 @@ if printed != stored:
     check(False, f"اختلاف الحروف عند {at}: {printed[at-30:at+40]} | {stored[at-30:at+40]}")
 
 # ٣. سلامة البنية
+PAIRS = {")": "(", "»": "«", "﴾": "﴿", "]": "["}
+# مواضع معلقة في data/corrections.json (9:5 و13:30 و33:35)، وبيت شعر (84:16-18)
+OPEN_ENDED = {"9:5", "13:30", "33:35", "84:16-18"}
+
+
+def balanced(text):
+    stack = []
+    for c in text:
+        if c in PAIRS.values():
+            stack.append(c)
+        elif c in PAIRS and (not stack or stack.pop() != PAIRS[c]):
+            return False
+    return not stack
+
+
 check([r["id"] for r in records] == list(range(1, len(records) + 1)), "تسلسل المعرّفات")
 for r in records:
     check(r["reflections"] or r["meanings"], f"سجل بلا محتوى {r['reference']}")
     for text in r["reflections"] + [m["meaning"] for m in r["meanings"]]:
         check(text and text == text.strip() and not re.search(r"\*\*|\[\^|^- |--- Page|\[صورة|\[نص", text), f"بقايا تنسيق {r['reference']}: {text[:60]}")
-        check(text.count("﴿") == text.count("﴾"), f"قوس قرآني غير مغلق {r['reference']}")
+        check(balanced(text), f"قوس غير مغلق أو مغلق بغير نظيره {r['reference']}: {text[-60:]}")
+    for text in r["reflections"]:
+        check(re.search(r"[.!؟)»﴾]$", text) or r["reference"] in OPEN_ENDED, f"هداية بلا علامة ختام {r['reference']}: {text[-60:]}")
 
 # ٤. الرقم المطبوع للصفحة هو رقم صفحة المصحف المذكور في النص المفرغ
 tags = [(int(p), int(t)) for p, t in re.findall(r"--- Page (\d+) ---\s*\[صورة: صفحة المصحف ([٠-٩]+)", md)]
