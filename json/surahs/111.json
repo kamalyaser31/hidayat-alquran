@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 111,
+    "surah_number": 111,
     "name": "المسد",
     "ayah_count": 5
   },
@@ -22,17 +30,16 @@
     {
       "id": 5299,
       "reference": "111:1",
-      "surah": 111,
-      "ayah_from": 1,
-      "ayah_to": 1,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "تَبَّتۡ يَدَآ أَبِي لَهَبࣲ وَتَبَّ"
+          "ayah_key": "111:1",
+          "surah_number": 111,
+          "ayah_number": 1,
+          "text": "تَبَّتۡ يَدَآ أَبِي لَهَبࣲ وَتَبَّ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لا ينفع المرءَ إلَّا عمله، ومن بطَّأ به عملُه لم يُسرع به نسبُه، ولنا في أبي لهَبٍ عبرة.",
         "في الدِّين لا مُداهنةَ ولا مماراة، ولكنَّها المفاصلة التامَّة مع أعداء الله، ولو كانوا من أقرب الأقربين."
@@ -44,21 +51,23 @@
     {
       "id": 5300,
       "reference": "111:2-3",
-      "surah": 111,
-      "ayah_from": 2,
-      "ayah_to": 3,
-      "partial": false,
       "ayahs": [
         {
-          "number": 2,
-          "text": "مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ"
+          "ayah_key": "111:2",
+          "surah_number": 111,
+          "ayah_number": 2,
+          "text": "مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ",
+          "is_complete": true
         },
         {
-          "number": 3,
-          "text": "سَيَصۡلَىٰ نَارࣰا ذَاتَ لَهَبࣲ"
+          "ayah_key": "111:3",
+          "surah_number": 111,
+          "ayah_number": 3,
+          "text": "سَيَصۡلَىٰ نَارࣰا ذَاتَ لَهَبࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "في هذه الآية معجزةٌ لنبيِّنا ﷺ، فقد قطع القرآنُ بهلاك أبي لهَب، ولو أنَّه أظهر الإسلامَ ولو مصانعةً لكذَّبَه، ولكنَّه صدَّق القُرآنْ، بثباته على الكُفرانْ.",
         "سنَّة الله ماضيةٌ في الذين ظلموا؛ في الدنيا تَبابٌ وخُسرانْ، وفي الآخرة جحيمٌ ونيرانْ، أعاذنا الله من الخِذلانْ."
@@ -70,21 +79,23 @@
     {
       "id": 5301,
       "reference": "111:4-5",
-      "surah": 111,
-      "ayah_from": 4,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 4,
-          "text": "وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ"
+          "ayah_key": "111:4",
+          "surah_number": 111,
+          "ayah_number": 4,
+          "text": "وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ",
+          "is_complete": true
         },
         {
-          "number": 5,
-          "text": "فِي جِيدِهَا حَبۡلࣱ مِّن مَّسَدِۭ"
+          "ayah_key": "111:5",
+          "surah_number": 111,
+          "ayah_number": 5,
+          "text": "فِي جِيدِهَا حَبۡلࣱ مِّن مَّسَدِۭ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "المعركة مع الباطل معركةُ كلِّ مسلم، من كبيرٍ وصغير وذكرٍ وأُنثى، وعلى الجميع أن يتسلَّحوا بالإيمان في هذه المعركة المصيريَّة، فكلٌّ له عملٌ فيها.",
         "تُفاخر المرأة عادةً بما تُحلِّي به جِيدَها من ذهبٍ وفضَّة، فلتفخَر امرأةُ أبي لهَبٍ بطَوقٍ من ليفٍ خَشِن؛ إهانةً وإذلالًا، وإنه لمصيرُ كلِّ مَن تَزيَّن بالباطل."

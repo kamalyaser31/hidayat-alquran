@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 90,
+    "surah_number": 90,
     "name": "البلد",
     "ayah_count": 20
   },
@@ -22,21 +30,23 @@
     {
       "id": 5170,
       "reference": "90:1-2",
-      "surah": 90,
-      "ayah_from": 1,
-      "ayah_to": 2,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "لَآ أُقۡسِمُ بِهَٰذَا ٱلۡبَلَدِ"
+          "ayah_key": "90:1",
+          "surah_number": 90,
+          "ayah_number": 1,
+          "text": "لَآ أُقۡسِمُ بِهَٰذَا ٱلۡبَلَدِ",
+          "is_complete": true
         },
         {
-          "number": 2,
-          "text": "وَأَنتَ حِلُّۢ بِهَٰذَا ٱلۡبَلَدِ"
+          "ayah_key": "90:2",
+          "surah_number": 90,
+          "ayah_number": 2,
+          "text": "وَأَنتَ حِلُّۢ بِهَٰذَا ٱلۡبَلَدِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "أقسم الله بمكَّةَ تعظيمًا لشأنها، وكيف لا يكون عظيمًا مكانٌ انبثق منه نورُ الإسلامْ، ورُفع فيه البيتُ الحرامْ، وخرج منه رسولُ السَّلامْ؟"
       ],
@@ -47,17 +57,16 @@
     {
       "id": 5171,
       "reference": "90:3",
-      "surah": 90,
-      "ayah_from": 3,
-      "ayah_to": 3,
-      "partial": false,
       "ayahs": [
         {
-          "number": 3,
-          "text": "وَوَالِدࣲ وَمَا وَلَدَ"
+          "ayah_key": "90:3",
+          "surah_number": 90,
+          "ayah_number": 3,
+          "text": "وَوَالِدࣲ وَمَا وَلَدَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "في ذكر الوالد والولد تنبيهٌ على أهميَّة بِرِّ الآباء بأولادهم بحُسن تنشئتهم على الدِّين القويم، وبِرِّ الأولاد بالآباء الذين هم سببُ وجودهم وبابُهم الذي يَلِجونَ منه إلى الجنَّة."
       ],
@@ -68,17 +77,16 @@
     {
       "id": 5172,
       "reference": "90:4",
-      "surah": 90,
-      "ayah_from": 4,
-      "ayah_to": 4,
-      "partial": false,
       "ayahs": [
         {
-          "number": 4,
-          "text": "لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِي كَبَدٍ"
+          "ayah_key": "90:4",
+          "surah_number": 90,
+          "ayah_number": 4,
+          "text": "لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِي كَبَدٍ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "الدنيا دارُ ابتلاءٍ واختبار، وعلى المسلم أن يوطِّنَ نفسَه على الصبر على لَأْوائها، وتحمُّل مَصاعبها، قابضًا على دينه كما يُقبَض على الجمر."
       ],
@@ -89,17 +97,16 @@
     {
       "id": 5173,
       "reference": "90:5",
-      "surah": 90,
-      "ayah_from": 5,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 5,
-          "text": "أَيَحۡسَبُ أَن لَّن يَقۡدِرَ عَلَيۡهِ أَحَدࣱ"
+          "ayah_key": "90:5",
+          "surah_number": 90,
+          "ayah_number": 5,
+          "text": "أَيَحۡسَبُ أَن لَّن يَقۡدِرَ عَلَيۡهِ أَحَدࣱ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "جرأة العبد على المعاصي وإسرافُه في الآثام علامةٌ على غَفلته عن قدرة الله عليه، فمَن استحضر قدرةَ الجبَّار انزجرَ وانتهى."
       ],
@@ -110,17 +117,16 @@
     {
       "id": 5174,
       "reference": "90:6",
-      "surah": 90,
-      "ayah_from": 6,
-      "ayah_to": 6,
-      "partial": false,
       "ayahs": [
         {
-          "number": 6,
-          "text": "يَقُولُ أَهۡلَكۡتُ مَالࣰا لُّبَدًا"
+          "ayah_key": "90:6",
+          "surah_number": 90,
+          "ayah_number": 6,
+          "text": "يَقُولُ أَهۡلَكۡتُ مَالࣰا لُّبَدًا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "إنفاق المال في الشَّهَوات والمعاصي إتلافٌ له وإهلاك؛ لأنه لا يرجع على صاحبه إلا بالنَّدامة والخَسار."
       ],
@@ -131,17 +137,16 @@
     {
       "id": 5175,
       "reference": "90:7",
-      "surah": 90,
-      "ayah_from": 7,
-      "ayah_to": 7,
-      "partial": false,
       "ayahs": [
         {
-          "number": 7,
-          "text": "أَيَحۡسَبُ أَن لَّمۡ يَرَهُۥٓ أَحَدٌ"
+          "ayah_key": "90:7",
+          "surah_number": 90,
+          "ayah_number": 7,
+          "text": "أَيَحۡسَبُ أَن لَّمۡ يَرَهُۥٓ أَحَدٌ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "كم من قلوبٍ تعافَت حين تدبَّرت هذه الآيةَ من ذنوب الخلَواتْ، وبرئت من آثار المُنكراتْ."
       ],
@@ -152,21 +157,23 @@
     {
       "id": 5176,
       "reference": "90:8-9",
-      "surah": 90,
-      "ayah_from": 8,
-      "ayah_to": 9,
-      "partial": false,
       "ayahs": [
         {
-          "number": 8,
-          "text": "أَلَمۡ نَجۡعَل لَّهُۥ عَيۡنَيۡنِ"
+          "ayah_key": "90:8",
+          "surah_number": 90,
+          "ayah_number": 8,
+          "text": "أَلَمۡ نَجۡعَل لَّهُۥ عَيۡنَيۡنِ",
+          "is_complete": true
         },
         {
-          "number": 9,
-          "text": "وَلِسَانࣰا وَشَفَتَيۡنِ"
+          "ayah_key": "90:9",
+          "surah_number": 90,
+          "ayah_number": 9,
+          "text": "وَلِسَانࣰا وَشَفَتَيۡنِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "كلُّ طَرفة عينٍ تَطرِفُها، وكلُّ إطباق شفاهٍ تُطبقها، تذكِّرك أيها الإنسانُ بعظيم نِعَم الله عليك، ولا يجحَدُها إلا كَفورٌ كَنود."
       ],
@@ -177,17 +184,16 @@
     {
       "id": 5177,
       "reference": "90:10",
-      "surah": 90,
-      "ayah_from": 10,
-      "ayah_to": 10,
-      "partial": false,
       "ayahs": [
         {
-          "number": 10,
-          "text": "وَهَدَيۡنَٰهُ ٱلنَّجۡدَيۡنِ"
+          "ayah_key": "90:10",
+          "surah_number": 90,
+          "ayah_number": 10,
+          "text": "وَهَدَيۡنَٰهُ ٱلنَّجۡدَيۡنِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "آتاك الله أيها الإنسانُ قدرةً فِطريَّة على تمييز الحقِّ من الباطل، وإنما تضعُف هذه القدرةُ وتتلاشى بمُكابرة الحقِّ وجَحد البراهين."
       ],
@@ -198,21 +204,23 @@
     {
       "id": 5178,
       "reference": "90:11-12",
-      "surah": 90,
-      "ayah_from": 11,
-      "ayah_to": 12,
-      "partial": false,
       "ayahs": [
         {
-          "number": 11,
-          "text": "فَلَا ٱقۡتَحَمَ ٱلۡعَقَبَةَ"
+          "ayah_key": "90:11",
+          "surah_number": 90,
+          "ayah_number": 11,
+          "text": "فَلَا ٱقۡتَحَمَ ٱلۡعَقَبَةَ",
+          "is_complete": true
         },
         {
-          "number": 12,
-          "text": "وَمَآ أَدۡرَىٰكَ مَا ٱلۡعَقَبَةُ"
+          "ayah_key": "90:12",
+          "surah_number": 90,
+          "ayah_number": 12,
+          "text": "وَمَآ أَدۡرَىٰكَ مَا ٱلۡعَقَبَةُ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "فَلَا ٱقۡتَحَمَ",
           "meaning": "فهَلَّا تَجاوَز."
@@ -228,17 +236,16 @@
     {
       "id": 5179,
       "reference": "90:13",
-      "surah": 90,
-      "ayah_from": 13,
-      "ayah_to": 13,
-      "partial": false,
       "ayahs": [
         {
-          "number": 13,
-          "text": "فَكُّ رَقَبَةٍ"
+          "ayah_key": "90:13",
+          "surah_number": 90,
+          "ayah_number": 13,
+          "text": "فَكُّ رَقَبَةٍ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ترغِّب شريعة الإسلام في إعتاق الرِّقاب المملوكة؛ تحريرًا للبشَر من رِبقة العبوديَّة لغير الله؛ لئلَّا يخضعوا لغير سُلطانه."
       ],
@@ -249,17 +256,16 @@
     {
       "id": 5180,
       "reference": "90:14",
-      "surah": 90,
-      "ayah_from": 14,
-      "ayah_to": 14,
-      "partial": false,
       "ayahs": [
         {
-          "number": 14,
-          "text": "أَوۡ إِطۡعَٰمࣱ فِي يَوۡمࣲ ذِي مَسۡغَبَةࣲ"
+          "ayah_key": "90:14",
+          "surah_number": 90,
+          "ayah_number": 14,
+          "text": "أَوۡ إِطۡعَٰمࣱ فِي يَوۡمࣲ ذِي مَسۡغَبَةࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "على المِحَكِّ تظهر معادنُ الرجال، وفي زمن القَحط والجَدب يزداد الشحُّ والبُخل، فلا يجود بماله حينئذٍ إلا سخيٌّ كريمٌ يؤثر الآخرةَ على الدنيا."
       ],
@@ -270,21 +276,23 @@
     {
       "id": 5181,
       "reference": "90:15-16",
-      "surah": 90,
-      "ayah_from": 15,
-      "ayah_to": 16,
-      "partial": false,
       "ayahs": [
         {
-          "number": 15,
-          "text": "يَتِيمࣰا ذَا مَقۡرَبَةٍ"
+          "ayah_key": "90:15",
+          "surah_number": 90,
+          "ayah_number": 15,
+          "text": "يَتِيمࣰا ذَا مَقۡرَبَةٍ",
+          "is_complete": true
         },
         {
-          "number": 16,
-          "text": "أَوۡ مِسۡكِينࣰا ذَا مَتۡرَبَةࣲ"
+          "ayah_key": "90:16",
+          "surah_number": 90,
+          "ayah_number": 16,
+          "text": "أَوۡ مِسۡكِينࣰا ذَا مَتۡرَبَةࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لو أنَّ كلَّ مُقتدرٍ تكفَّل بأهل قَرابته من المحتاجينَ، لما اضطُرَّ يتيمٌ ولا فقيرٌ أن يُريقَ ماء وجهه في تكفُّف الأبعَدينَ."
       ],
@@ -295,17 +303,16 @@
     {
       "id": 5182,
       "reference": "90:17",
-      "surah": 90,
-      "ayah_from": 17,
-      "ayah_to": 17,
-      "partial": false,
       "ayahs": [
         {
-          "number": 17,
-          "text": "ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُواْ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ وَتَوَاصَوۡاْ بِٱلۡمَرۡحَمَةِ"
+          "ayah_key": "90:17",
+          "surah_number": 90,
+          "ayah_number": 17,
+          "text": "ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُواْ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ وَتَوَاصَوۡاْ بِٱلۡمَرۡحَمَةِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "مدارُ أمر الطَّاعات على أصلَين جليلَين؛ تعظيمِ أمر الله تعالى والتَّواصي بالصبر عليه، والشَّفقةِ على الضُّعفاء والتَّواصي برحمتهم."
       ],
@@ -316,17 +323,16 @@
     {
       "id": 5183,
       "reference": "90:18",
-      "surah": 90,
-      "ayah_from": 18,
-      "ayah_to": 18,
-      "partial": false,
       "ayahs": [
         {
-          "number": 18,
-          "text": "أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡمَيۡمَنَةِ"
+          "ayah_key": "90:18",
+          "surah_number": 90,
+          "ayah_number": 18,
+          "text": "أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡمَيۡمَنَةِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "الإحسان إلى خَلق الله بابٌ عظيم من أبواب الفلاح في الدنيا والآخرة، وبمقدار إحسانك يكون قربُك من السُّعداء أهل اليمين."
       ],
@@ -337,17 +343,16 @@
     {
       "id": 5184,
       "reference": "90:19",
-      "surah": 90,
-      "ayah_from": 19,
-      "ayah_to": 19,
-      "partial": false,
       "ayahs": [
         {
-          "number": 19,
-          "text": "وَٱلَّذِينَ كَفَرُواْ بِـَٔايَٰتِنَا هُمۡ أَصۡحَٰبُ ٱلۡمَشۡـَٔمَةِ"
+          "ayah_key": "90:19",
+          "surah_number": 90,
+          "ayah_number": 19,
+          "text": "وَٱلَّذِينَ كَفَرُواْ بِـَٔايَٰتِنَا هُمۡ أَصۡحَٰبُ ٱلۡمَشۡـَٔمَةِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "الشؤم وانقطاع البركة ليس فيما يتوهَّمه الإنسانُ من أسباب، ولكنَّه يحصل بالكفر والشِّرك والعصيان."
       ],
@@ -358,17 +363,16 @@
     {
       "id": 5185,
       "reference": "90:20",
-      "surah": 90,
-      "ayah_from": 20,
-      "ayah_to": 20,
-      "partial": false,
       "ayahs": [
         {
-          "number": 20,
-          "text": "عَلَيۡهِمۡ نَارࣱ مُّؤۡصَدَةُۢ"
+          "ayah_key": "90:20",
+          "surah_number": 90,
+          "ayah_number": 20,
+          "text": "عَلَيۡهِمۡ نَارࣱ مُّؤۡصَدَةُۢ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "إذا كان الإنسانُ في شدَّة الحرِّ لا يُطيق البقاءَ في سيَّارةٍ مغلقةٍ لا تكييفَ فيها بضعَ دقائق، فكيف يتحمَّل نارًا شديدة الحرِّ، لا سبيلَ إلى الخروج منها؟"
       ],

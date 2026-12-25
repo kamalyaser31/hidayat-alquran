@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 105,
+    "surah_number": 105,
     "name": "الفيل",
     "ayah_count": 5
   },
@@ -22,21 +30,23 @@
     {
       "id": 5280,
       "reference": "105:1-2",
-      "surah": 105,
-      "ayah_from": 1,
-      "ayah_to": 2,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ"
+          "ayah_key": "105:1",
+          "surah_number": 105,
+          "ayah_number": 1,
+          "text": "أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ",
+          "is_complete": true
         },
         {
-          "number": 2,
-          "text": "أَلَمۡ يَجۡعَلۡ كَيۡدَهُمۡ فِي تَضۡلِيلࣲ"
+          "ayah_key": "105:2",
+          "surah_number": 105,
+          "ayah_number": 2,
+          "text": "أَلَمۡ يَجۡعَلۡ كَيۡدَهُمۡ فِي تَضۡلِيلࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "كلُّ مَن أراد الحقَّ بسوء فإنَّ الله تعالى يجعل كيدَه في نحره، وسعيَه إلى خُسرانٍ وتَباب؛ ﴿إِنَّهُمۡ يَكِيدُونَ كَيۡدࣰا وَأَكِيدُ كَيۡدࣰا﴾.",
         "يا خيبةَ مَن يظنُّ الله غافلًا عن كيده وتربُّصه بالآخرين! إنَّ الله لفاضحُه ومذلُّه، وها هم أولاءِ أصحابُ الفيل غدا كيدُهم عارًا عليهم إلى يوم الدِّين."
@@ -48,25 +58,30 @@
     {
       "id": 5281,
       "reference": "105:3-5",
-      "surah": 105,
-      "ayah_from": 3,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 3,
-          "text": "وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ"
+          "ayah_key": "105:3",
+          "surah_number": 105,
+          "ayah_number": 3,
+          "text": "وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ",
+          "is_complete": true
         },
         {
-          "number": 4,
-          "text": "تَرۡمِيهِم بِحِجَارَةࣲ مِّن سِجِّيلࣲ"
+          "ayah_key": "105:4",
+          "surah_number": 105,
+          "ayah_number": 4,
+          "text": "تَرۡمِيهِم بِحِجَارَةࣲ مِّن سِجِّيلࣲ",
+          "is_complete": true
         },
         {
-          "number": 5,
-          "text": "فَجَعَلَهُمۡ كَعَصۡفࣲ مَّأۡكُولِۭ"
+          "ayah_key": "105:5",
+          "surah_number": 105,
+          "ayah_number": 5,
+          "text": "فَجَعَلَهُمۡ كَعَصۡفࣲ مَّأۡكُولِۭ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "أَبَابِيلَ",
           "meaning": "جماعاتٍ مُتتابِعة."

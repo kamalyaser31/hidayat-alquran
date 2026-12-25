@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 78,
+    "surah_number": 78,
     "name": "النبأ",
     "ayah_count": 40
   },
@@ -22,21 +30,23 @@
     {
       "id": 4951,
       "reference": "78:1-2",
-      "surah": 78,
-      "ayah_from": 1,
-      "ayah_to": 2,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "عَمَّ يَتَسَآءَلُونَ"
+          "ayah_key": "78:1",
+          "surah_number": 78,
+          "ayah_number": 1,
+          "text": "عَمَّ يَتَسَآءَلُونَ",
+          "is_complete": true
         },
         {
-          "number": 2,
-          "text": "عَنِ ٱلنَّبَإِ ٱلۡعَظِيمِ"
+          "ayah_key": "78:2",
+          "surah_number": 78,
+          "ayah_number": 2,
+          "text": "عَنِ ٱلنَّبَإِ ٱلۡعَظِيمِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "أعظمُ الأنباء والأخبار ما اتَّصل بالإيمان والقرآن والبعث.",
         "عظمةُ أحاديثنا وأخبارنا تكون بقَدر ما نضخُّ فيها من الوحي والتذكير بالآخرة."
@@ -48,17 +58,16 @@
     {
       "id": 4952,
       "reference": "78:3",
-      "surah": 78,
-      "ayah_from": 3,
-      "ayah_to": 3,
-      "partial": false,
       "ayahs": [
         {
-          "number": 3,
-          "text": "ٱلَّذِي هُمۡ فِيهِ مُخۡتَلِفُونَ"
+          "ayah_key": "78:3",
+          "surah_number": 78,
+          "ayah_number": 3,
+          "text": "ٱلَّذِي هُمۡ فِيهِ مُخۡتَلِفُونَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "المناوئون للحقِّ القويم تفرِّقُهم أهواؤهم، فتختلفُ كلمتُهم، وتتناقضُ أباطيلُهم."
       ],
@@ -69,21 +78,23 @@
     {
       "id": 4953,
       "reference": "78:4-5",
-      "surah": 78,
-      "ayah_from": 4,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 4,
-          "text": "كَلَّا سَيَعۡلَمُونَ"
+          "ayah_key": "78:4",
+          "surah_number": 78,
+          "ayah_number": 4,
+          "text": "كَلَّا سَيَعۡلَمُونَ",
+          "is_complete": true
         },
         {
-          "number": 5,
-          "text": "ثُمَّ كَلَّا سَيَعۡلَمُونَ"
+          "ayah_key": "78:5",
+          "surah_number": 78,
+          "ayah_number": 5,
+          "text": "ثُمَّ كَلَّا سَيَعۡلَمُونَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "نعم، قد لا يُجدي التهديدُ في حمل الناس على الإيمان، ولكنَّه على الأقلِّ يجعلهم ينظرون إلى الموضوع باهتمامٍ وعناية."
       ],
@@ -94,21 +105,23 @@
     {
       "id": 4954,
       "reference": "78:6-7",
-      "surah": 78,
-      "ayah_from": 6,
-      "ayah_to": 7,
-      "partial": false,
       "ayahs": [
         {
-          "number": 6,
-          "text": "أَلَمۡ نَجۡعَلِ ٱلۡأَرۡضَ مِهَٰدࣰا"
+          "ayah_key": "78:6",
+          "surah_number": 78,
+          "ayah_number": 6,
+          "text": "أَلَمۡ نَجۡعَلِ ٱلۡأَرۡضَ مِهَٰدࣰا",
+          "is_complete": true
         },
         {
-          "number": 7,
-          "text": "وَٱلۡجِبَالَ أَوۡتَادࣰا"
+          "ayah_key": "78:7",
+          "surah_number": 78,
+          "ayah_number": 7,
+          "text": "وَٱلۡجِبَالَ أَوۡتَادࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "إذا كان المهدُ علامةَ الحنان والرِّفق والعناية بالطفل الرضيع، فإن الله جعل الأرضَ كلَّها مهدًا لعباده؛ رحمةً بهم وحنانًا.",
         "حتى الجبالُ الشامخة العظيمة جعلها الله مسخَّرةً لخلقه؛ لتكونَ رسالةً منه إليهم بعظيم رحمته، وجميل لطفه."
@@ -120,17 +133,16 @@
     {
       "id": 4955,
       "reference": "78:8",
-      "surah": 78,
-      "ayah_from": 8,
-      "ayah_to": 8,
-      "partial": false,
       "ayahs": [
         {
-          "number": 8,
-          "text": "وَخَلَقۡنَٰكُمۡ أَزۡوَٰجࣰا"
+          "ayah_key": "78:8",
+          "surah_number": 78,
+          "ayah_number": 8,
+          "text": "وَخَلَقۡنَٰكُمۡ أَزۡوَٰجࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "من مِنَن الله على خَلقه أن جعلَهم أصنافًا شتَّى؛ لتتكاملَ بهم الحياة، وتنتظمَ شؤونُها، ففي التنوُّع جمالٌ وبهجة."
       ],
@@ -141,17 +153,16 @@
     {
       "id": 4956,
       "reference": "78:9",
-      "surah": 78,
-      "ayah_from": 9,
-      "ayah_to": 9,
-      "partial": false,
       "ayahs": [
         {
-          "number": 9,
-          "text": "وَجَعَلۡنَا نَوۡمَكُمۡ سُبَاتࣰا"
+          "ayah_key": "78:9",
+          "surah_number": 78,
+          "ayah_number": 9,
+          "text": "وَجَعَلۡنَا نَوۡمَكُمۡ سُبَاتࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "النوم نعمةٌ تستوجب الشُّكر؛ فهو محطَّة لتخَفُّف الجسد من إعيائه، وتهيئةٌ له لمواصلة كفاحه، فلا بدَّ من أخذ النصيب الوافي منه."
       ],
@@ -162,17 +173,16 @@
     {
       "id": 4957,
       "reference": "78:10",
-      "surah": 78,
-      "ayah_from": 10,
-      "ayah_to": 10,
-      "partial": false,
       "ayahs": [
         {
-          "number": 10,
-          "text": "وَجَعَلۡنَا ٱلَّيۡلَ لِبَاسࣰا"
+          "ayah_key": "78:10",
+          "surah_number": 78,
+          "ayah_number": 10,
+          "text": "وَجَعَلۡنَا ٱلَّيۡلَ لِبَاسࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ليس الليلُ للوَحشة والقلق، ولا للفجور والفسوق، ولكنَّه لسكون الأجساد، وطُمَأنينة الأرواح، وإشراق النفوس بالطاعة."
       ],
@@ -183,17 +193,16 @@
     {
       "id": 4958,
       "reference": "78:11",
-      "surah": 78,
-      "ayah_from": 11,
-      "ayah_to": 11,
-      "partial": false,
       "ayahs": [
         {
-          "number": 11,
-          "text": "وَجَعَلۡنَا ٱلنَّهَارَ مَعَاشࣰا"
+          "ayah_key": "78:11",
+          "surah_number": 78,
+          "ayah_number": 11,
+          "text": "وَجَعَلۡنَا ٱلنَّهَارَ مَعَاشࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "اقتضت سُنن الله الكونيَّةُ أن يكونَ النهار الزمنَ الأنجع للعمل وطلب الرِّزق، فيا لخَسارة مَن أعرض عن هذه السنَّة!"
       ],
@@ -204,17 +213,16 @@
     {
       "id": 4959,
       "reference": "78:12",
-      "surah": 78,
-      "ayah_from": 12,
-      "ayah_to": 12,
-      "partial": false,
       "ayahs": [
         {
-          "number": 12,
-          "text": "وَبَنَيۡنَا فَوۡقَكُمۡ سَبۡعࣰا شِدَادࣰا"
+          "ayah_key": "78:12",
+          "surah_number": 78,
+          "ayah_number": 12,
+          "text": "وَبَنَيۡنَا فَوۡقَكُمۡ سَبۡعࣰا شِدَادࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "من آثار عناية الله بعباده أن رفعَ فوقهم هذه السَّماواتِ القويةَ الشديدة، لتؤدِّيَ وظائفَ جليلةً ومَنافعَ عظيمة، فهي لهم كالسَّقف فيه حفظُهم وسلامتُهم."
       ],
@@ -225,17 +233,16 @@
     {
       "id": 4960,
       "reference": "78:13",
-      "surah": 78,
-      "ayah_from": 13,
-      "ayah_to": 13,
-      "partial": false,
       "ayahs": [
         {
-          "number": 13,
-          "text": "وَجَعَلۡنَا سِرَاجࣰا وَهَّاجࣰا"
+          "ayah_key": "78:13",
+          "surah_number": 78,
+          "ayah_number": 13,
+          "text": "وَجَعَلۡنَا سِرَاجࣰا وَهَّاجࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لو أصلح إنسانٌ مصابيحَ بيوتنا بلا أجر، لاستوجبَ عاطرَ ثنائنا، فما بالكُم بمَن منحَنا مصباحًا يُنير أبدًا دروبَنا، ويُدفئ دومًا أجسادنا؛ كم يستحقُّ من شُكرنا؟"
       ],
@@ -246,25 +253,30 @@
     {
       "id": 4961,
       "reference": "78:14-16",
-      "surah": 78,
-      "ayah_from": 14,
-      "ayah_to": 16,
-      "partial": false,
       "ayahs": [
         {
-          "number": 14,
-          "text": "وَأَنزَلۡنَا مِنَ ٱلۡمُعۡصِرَٰتِ مَآءࣰ ثَجَّاجࣰا"
+          "ayah_key": "78:14",
+          "surah_number": 78,
+          "ayah_number": 14,
+          "text": "وَأَنزَلۡنَا مِنَ ٱلۡمُعۡصِرَٰتِ مَآءࣰ ثَجَّاجࣰا",
+          "is_complete": true
         },
         {
-          "number": 15,
-          "text": "لِّنُخۡرِجَ بِهِۦ حَبࣰّا وَنَبَاتࣰا"
+          "ayah_key": "78:15",
+          "surah_number": 78,
+          "ayah_number": 15,
+          "text": "لِّنُخۡرِجَ بِهِۦ حَبࣰّا وَنَبَاتࣰا",
+          "is_complete": true
         },
         {
-          "number": 16,
-          "text": "وَجَنَّٰتٍ أَلۡفَافًا"
+          "ayah_key": "78:16",
+          "surah_number": 78,
+          "ayah_number": 16,
+          "text": "وَجَنَّٰتٍ أَلۡفَافًا",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "ٱلۡمُعۡصِرَٰتِ",
           "meaning": "السُّحُبِ المُمطِرة."
@@ -284,17 +296,16 @@
     {
       "id": 4962,
       "reference": "78:17",
-      "surah": 78,
-      "ayah_from": 17,
-      "ayah_to": 17,
-      "partial": false,
       "ayahs": [
         {
-          "number": 17,
-          "text": "إِنَّ يَوۡمَ ٱلۡفَصۡلِ كَانَ مِيقَٰتࣰا"
+          "ayah_key": "78:17",
+          "surah_number": 78,
+          "ayah_number": 17,
+          "text": "إِنَّ يَوۡمَ ٱلۡفَصۡلِ كَانَ مِيقَٰتࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ما أكثرَ المظلومين المقهورين الذين لا يجدون في هذه الحياة إنصافًا ولا عدلًا، فبُشراهُم يومُ الفصل الذي ينتصفُ فيه كلُّ مظلومٍ من ظالمه."
       ],
@@ -305,17 +316,16 @@
     {
       "id": 4963,
       "reference": "78:18",
-      "surah": 78,
-      "ayah_from": 18,
-      "ayah_to": 18,
-      "partial": false,
       "ayahs": [
         {
-          "number": 18,
-          "text": "يَوۡمَ يُنفَخُ فِي ٱلصُّورِ فَتَأۡتُونَ أَفۡوَاجࣰا"
+          "ayah_key": "78:18",
+          "surah_number": 78,
+          "ayah_number": 18,
+          "text": "يَوۡمَ يُنفَخُ فِي ٱلصُّورِ فَتَأۡتُونَ أَفۡوَاجࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "يا له من يومٍ مَهيب؛ حين يُبعَث الخلقُ جميعًا من قبورهم، ويقدَمون من كلِّ حدَبٍ على ربِّهم، فيا خيبةَ من أتى الحسابَ بكتابٍ خالٍ من الصالحات."
       ],
@@ -326,17 +336,16 @@
     {
       "id": 4964,
       "reference": "78:19",
-      "surah": 78,
-      "ayah_from": 19,
-      "ayah_to": 19,
-      "partial": false,
       "ayahs": [
         {
-          "number": 19,
-          "text": "وَفُتِحَتِ ٱلسَّمَآءُ فَكَانَتۡ أَبۡوَٰبࣰا"
+          "ayah_key": "78:19",
+          "surah_number": 78,
+          "ayah_number": 19,
+          "text": "وَفُتِحَتِ ٱلسَّمَآءُ فَكَانَتۡ أَبۡوَٰبࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "من هَول يوم القيامة تختلُّ السُّنن وتضطرب، فها هي ذي السماء المتينةُ في بنائها، القويَّةُ في إنشائها، تتصدَّع وتتشقَّق وتغدو ذاتَ فُروج."
       ],
@@ -347,17 +356,16 @@
     {
       "id": 4965,
       "reference": "78:20",
-      "surah": 78,
-      "ayah_from": 20,
-      "ayah_to": 20,
-      "partial": false,
       "ayahs": [
         {
-          "number": 20,
-          "text": "وَسُيِّرَتِ ٱلۡجِبَالُ فَكَانَتۡ سَرَابًا"
+          "ayah_key": "78:20",
+          "surah_number": 78,
+          "ayah_number": 20,
+          "text": "وَسُيِّرَتِ ٱلۡجِبَالُ فَكَانَتۡ سَرَابًا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "مهما تطاولتَ وتعاظمتَ أيها العبدُ فلن تبلغَ الجبالَ طولًا، ولن تبلغَها قوَّة وشموخًا، فحنانَيكَ لا تغرَّنَّك نفسُك، فإنَّ لك في مصير الجبال عِبرةً ودليلًا!"
       ],
@@ -368,21 +376,23 @@
     {
       "id": 4966,
       "reference": "78:21-22",
-      "surah": 78,
-      "ayah_from": 21,
-      "ayah_to": 22,
-      "partial": false,
       "ayahs": [
         {
-          "number": 21,
-          "text": "إِنَّ جَهَنَّمَ كَانَتۡ مِرۡصَادࣰا"
+          "ayah_key": "78:21",
+          "surah_number": 78,
+          "ayah_number": 21,
+          "text": "إِنَّ جَهَنَّمَ كَانَتۡ مِرۡصَادࣰا",
+          "is_complete": true
         },
         {
-          "number": 22,
-          "text": "لِّلطَّٰغِينَ مَـَٔابࣰا"
+          "ayah_key": "78:22",
+          "surah_number": 78,
+          "ayah_number": 22,
+          "text": "لِّلطَّٰغِينَ مَـَٔابࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "مِرۡصَادࣰا",
           "meaning": "مكانًا لرَصدِ الكافرين."
@@ -398,17 +408,16 @@
     {
       "id": 4967,
       "reference": "78:23",
-      "surah": 78,
-      "ayah_from": 23,
-      "ayah_to": 23,
-      "partial": false,
       "ayahs": [
         {
-          "number": 23,
-          "text": "لَّٰبِثِينَ فِيهَآ أَحۡقَابࣰا"
+          "ayah_key": "78:23",
+          "surah_number": 78,
+          "ayah_number": 23,
+          "text": "لَّٰبِثِينَ فِيهَآ أَحۡقَابࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "أَحۡقَابࣰا",
           "meaning": "دُهورًا لا تنقَطِع."
@@ -424,21 +433,23 @@
     {
       "id": 4968,
       "reference": "78:24-25",
-      "surah": 78,
-      "ayah_from": 24,
-      "ayah_to": 25,
-      "partial": false,
       "ayahs": [
         {
-          "number": 24,
-          "text": "لَّا يَذُوقُونَ فِيهَا بَرۡدࣰا وَلَا شَرَابًا"
+          "ayah_key": "78:24",
+          "surah_number": 78,
+          "ayah_number": 24,
+          "text": "لَّا يَذُوقُونَ فِيهَا بَرۡدࣰا وَلَا شَرَابًا",
+          "is_complete": true
         },
         {
-          "number": 25,
-          "text": "إِلَّا حَمِيمࣰا وَغَسَّاقࣰا"
+          "ayah_key": "78:25",
+          "surah_number": 78,
+          "ayah_number": 25,
+          "text": "إِلَّا حَمِيمࣰا وَغَسَّاقࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "وَغَسَّاقࣰا",
           "meaning": "صَديدَ أهلِ النَّار."
@@ -454,25 +465,30 @@
     {
       "id": 4969,
       "reference": "78:26-28",
-      "surah": 78,
-      "ayah_from": 26,
-      "ayah_to": 28,
-      "partial": false,
       "ayahs": [
         {
-          "number": 26,
-          "text": "جَزَآءࣰ وِفَاقًا"
+          "ayah_key": "78:26",
+          "surah_number": 78,
+          "ayah_number": 26,
+          "text": "جَزَآءࣰ وِفَاقًا",
+          "is_complete": true
         },
         {
-          "number": 27,
-          "text": "إِنَّهُمۡ كَانُواْ لَا يَرۡجُونَ حِسَابࣰا"
+          "ayah_key": "78:27",
+          "surah_number": 78,
+          "ayah_number": 27,
+          "text": "إِنَّهُمۡ كَانُواْ لَا يَرۡجُونَ حِسَابࣰا",
+          "is_complete": true
         },
         {
-          "number": 28,
-          "text": "وَكَذَّبُواْ بِـَٔايَٰتِنَا كِذَّابࣰا"
+          "ayah_key": "78:28",
+          "surah_number": 78,
+          "ayah_number": 28,
+          "text": "وَكَذَّبُواْ بِـَٔايَٰتِنَا كِذَّابࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "تعذيبُ الله الناسَ إنما هو مَحضُ عدلٍ منه سبحانه، فلا يُعاقَب إلا من استحقَّ العقاب بجُحوده وكُنوده."
       ],
@@ -483,17 +499,16 @@
     {
       "id": 4970,
       "reference": "78:29",
-      "surah": 78,
-      "ayah_from": 29,
-      "ayah_to": 29,
-      "partial": false,
       "ayahs": [
         {
-          "number": 29,
-          "text": "وَكُلَّ شَيۡءٍ أَحۡصَيۡنَٰهُ كِتَٰبࣰا"
+          "ayah_key": "78:29",
+          "surah_number": 78,
+          "ayah_number": 29,
+          "text": "وَكُلَّ شَيۡءٍ أَحۡصَيۡنَٰهُ كِتَٰبࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "نجح البشَرُ في ضبط كلِّ حركةٍ وصوت، وتصويرها وتوثيقها بوسائل التقنيَّة العصريَّة، ولو بلغَت في الخفاء والضَّآلة الغاية، فكيف بقُدرة الله على إحصاء عملك؟!"
       ],
@@ -504,17 +519,16 @@
     {
       "id": 4971,
       "reference": "78:30",
-      "surah": 78,
-      "ayah_from": 30,
-      "ayah_to": 30,
-      "partial": false,
       "ayahs": [
         {
-          "number": 30,
-          "text": "فَذُوقُواْ فَلَن نَّزِيدَكُمۡ إِلَّا عَذَابًا"
+          "ayah_key": "78:30",
+          "surah_number": 78,
+          "ayah_number": 30,
+          "text": "فَذُوقُواْ فَلَن نَّزِيدَكُمۡ إِلَّا عَذَابًا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "عن عبد الله بن عَمرو رضي الله عنهما قال: (ما نزلَت على أهل النار آيةٌ قطُّ أشدُّ منها؛ فهم في مزيدٍ من عذاب الله أبدًا)."
       ],
@@ -525,17 +539,16 @@
     {
       "id": 4972,
       "reference": "78:31",
-      "surah": 78,
-      "ayah_from": 31,
-      "ayah_to": 31,
-      "partial": false,
       "ayahs": [
         {
-          "number": 31,
-          "text": "إِنَّ لِلۡمُتَّقِينَ مَفَازًا"
+          "ayah_key": "78:31",
+          "surah_number": 78,
+          "ayah_number": 31,
+          "text": "إِنَّ لِلۡمُتَّقِينَ مَفَازًا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "نصيبُك من الظفَر بالمحبوب، والنجاة من المكروه، بمقدار نصيبك منَ التقوى، فعليكَ بالتقوى؛ فهي دومًا أبقى وأقوى."
       ],
@@ -546,25 +559,30 @@
     {
       "id": 4973,
       "reference": "78:32-34",
-      "surah": 78,
-      "ayah_from": 32,
-      "ayah_to": 34,
-      "partial": false,
       "ayahs": [
         {
-          "number": 32,
-          "text": "حَدَآئِقَ وَأَعۡنَٰبࣰا"
+          "ayah_key": "78:32",
+          "surah_number": 78,
+          "ayah_number": 32,
+          "text": "حَدَآئِقَ وَأَعۡنَٰبࣰا",
+          "is_complete": true
         },
         {
-          "number": 33,
-          "text": "وَكَوَاعِبَ أَتۡرَابࣰا"
+          "ayah_key": "78:33",
+          "surah_number": 78,
+          "ayah_number": 33,
+          "text": "وَكَوَاعِبَ أَتۡرَابࣰا",
+          "is_complete": true
         },
         {
-          "number": 34,
-          "text": "وَكَأۡسࣰا دِهَاقࣰا"
+          "ayah_key": "78:34",
+          "surah_number": 78,
+          "ayah_number": 34,
+          "text": "وَكَأۡسࣰا دِهَاقࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "وَكَوَاعِبَ",
           "meaning": "فتَياتٍ حَديثاتِ السِّنِّ، نَواهِدَ الصُّدور."
@@ -588,17 +606,16 @@
     {
       "id": 4974,
       "reference": "78:35",
-      "surah": 78,
-      "ayah_from": 35,
-      "ayah_to": 35,
-      "partial": false,
       "ayahs": [
         {
-          "number": 35,
-          "text": "لَّا يَسۡمَعُونَ فِيهَا لَغۡوࣰا وَلَا كِذَّٰبࣰا"
+          "ayah_key": "78:35",
+          "surah_number": 78,
+          "ayah_number": 35,
+          "text": "لَّا يَسۡمَعُونَ فِيهَا لَغۡوࣰا وَلَا كِذَّٰبࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ليتَنا نجتهد في جعل مجالسِنا نقيَّةً من اللَّغو والكذب والباطل؛ عسانا أن نتوسَّلَ بها إلى ربِّنا أن يبلِّغَنا تلك المجالسَ الطاهرة النقيَّة."
       ],
@@ -609,17 +626,16 @@
     {
       "id": 4975,
       "reference": "78:36",
-      "surah": 78,
-      "ayah_from": 36,
-      "ayah_to": 36,
-      "partial": false,
       "ayahs": [
         {
-          "number": 36,
-          "text": "جَزَآءࣰ مِّن رَّبِّكَ عَطَآءً حِسَابࣰا"
+          "ayah_key": "78:36",
+          "surah_number": 78,
+          "ayah_number": 36,
+          "text": "جَزَآءࣰ مِّن رَّبِّكَ عَطَآءً حِسَابࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لو جُوزوا بأعمالهم ما بلغوا هذا النعيمَ العظيم؛ ولكنَّ الله جازاهم بمقتضى وعده جزاءً مضاعفًا، وأعطاهم عطاءً كافيًا وافيًا لا مزيدَ عليه."
       ],
@@ -630,21 +646,23 @@
     {
       "id": 4976,
       "reference": "78:37-38",
-      "surah": 78,
-      "ayah_from": 37,
-      "ayah_to": 38,
-      "partial": false,
       "ayahs": [
         {
-          "number": 37,
-          "text": "رَّبِّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا ٱلرَّحۡمَٰنِۖ لَا يَمۡلِكُونَ مِنۡهُ خِطَابࣰا"
+          "ayah_key": "78:37",
+          "surah_number": 78,
+          "ayah_number": 37,
+          "text": "رَّبِّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا ٱلرَّحۡمَٰنِۖ لَا يَمۡلِكُونَ مِنۡهُ خِطَابࣰا",
+          "is_complete": true
         },
         {
-          "number": 38,
-          "text": "يَوۡمَ يَقُومُ ٱلرُّوحُ وَٱلۡمَلَٰٓئِكَةُ صَفࣰّاۖ لَّا يَتَكَلَّمُونَ إِلَّا مَنۡ أَذِنَ لَهُ ٱلرَّحۡمَٰنُ وَقَالَ صَوَابࣰا"
+          "ayah_key": "78:38",
+          "surah_number": 78,
+          "ayah_number": 38,
+          "text": "يَوۡمَ يَقُومُ ٱلرُّوحُ وَٱلۡمَلَٰٓئِكَةُ صَفࣰّاۖ لَّا يَتَكَلَّمُونَ إِلَّا مَنۡ أَذِنَ لَهُ ٱلرَّحۡمَٰنُ وَقَالَ صَوَابࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "في أهوال ذلك اليوم العصيب تتشوَّقُ نفوس المؤمنين إلى ربِّها الرحمن؛ طمعًا برأفته ورحمته التي وسعَت كلَّ شيء.",
         "إذا كانت مجالسُ الرؤساء والكبراء يجلِّلها الوَقارُ والهيبة، فما ظنُّكم بمجلسِ ملك الملوك وربِّ الأرباب؟! خابَ مَن لم يَرجُ لله وَقارًا."
@@ -656,17 +674,16 @@
     {
       "id": 4977,
       "reference": "78:39",
-      "surah": 78,
-      "ayah_from": 39,
-      "ayah_to": 39,
-      "partial": false,
       "ayahs": [
         {
-          "number": 39,
-          "text": "ذَٰلِكَ ٱلۡيَوۡمُ ٱلۡحَقُّۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ مَـَٔابًا"
+          "ayah_key": "78:39",
+          "surah_number": 78,
+          "ayah_number": 39,
+          "text": "ذَٰلِكَ ٱلۡيَوۡمُ ٱلۡحَقُّۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ مَـَٔابًا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "مَن رغب في سعادة الأبَد فليعمل عملًا يرجع فيه إلى ربِّه يومَ الفصل؛ وهو طاعتُه سبحانه وما فيه رضاه."
       ],
@@ -677,17 +694,16 @@
     {
       "id": 4978,
       "reference": "78:40",
-      "surah": 78,
-      "ayah_from": 40,
-      "ayah_to": 40,
-      "partial": false,
       "ayahs": [
         {
-          "number": 40,
-          "text": "إِنَّآ أَنذَرۡنَٰكُمۡ عَذَابࣰا قَرِيبࣰا يَوۡمَ يَنظُرُ ٱلۡمَرۡءُ مَا قَدَّمَتۡ يَدَاهُ وَيَقُولُ ٱلۡكَافِرُ يَٰلَيۡتَنِي كُنتُ تُرَٰبَۢا"
+          "ayah_key": "78:40",
+          "surah_number": 78,
+          "ayah_number": 40,
+          "text": "إِنَّآ أَنذَرۡنَٰكُمۡ عَذَابࣰا قَرِيبࣰا يَوۡمَ يَنظُرُ ٱلۡمَرۡءُ مَا قَدَّمَتۡ يَدَاهُ وَيَقُولُ ٱلۡكَافِرُ يَٰلَيۡتَنِي كُنتُ تُرَٰبَۢا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ما من ذرَّة عملٍ صالح إلا وستراها غدًا في صحيفتك، فاجتهد في أعمال البِرِّ؛ لتفرحَ بها يوم تُعرَض الأعمال وتُكشَف الصحُف."
       ],

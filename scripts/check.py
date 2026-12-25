@@ -1,8 +1,10 @@
-"""يفحص ملفات JSON مقابل نص الكتاب ونص المصحف مباشرة. التشغيل: python scripts/check.py"""
+"""يفحص ملفات JSON مقابل نص الكتاب ونص المصحف مباشرة. التشغيل: python scripts/check.py (يحتاج jsonschema)"""
 import json
 import re
 import sys
 from pathlib import Path
+
+from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -22,13 +24,27 @@ def check(ok, message):
         errors.append(message)
 
 
+# ٠. مطابقة السكيمة المشتركة
+validator = Draft202012Validator(json.loads((ROOT / "schema.json").read_text(encoding="utf-8")))
+
+
+def validate(data, name):
+    for e in validator.iter_errors(data):
+        check(False, f"السكيمة: {name}: {e.json_path}: {e.message[:80]}")
+
+
+validate(book, "الملف المجمع")
+
 # ١. كل آية موجودة مرة واحدة بترتيبها، ونصها هو نص المصحف حرفاً بحرف
 shown = {}
 order = []
 for r in records:
-    check(r["ayahs"][0]["number"] == r["ayah_from"] and r["ayahs"][-1]["number"] == r["ayah_to"], r["reference"])
+    first, last = r["ayahs"][0], r["ayahs"][-1]
+    span = first["ayah_key"] + (f"-{last['ayah_number']}" if last is not first else "")
+    check(span == r["reference"], r["reference"])
     for a in r["ayahs"]:
-        key = (r["surah"], a["number"])
+        key = (a["surah_number"], a["ayah_number"])
+        check(a["ayah_key"] == "%d:%d" % key and a["is_complete"] == (a["text"] == quran[key]), f"بيانات الآية {key}")
         if key not in shown:
             order.append(key)
         shown[key] = (shown[key] + " " if key in shown else "") + a["text"]
@@ -51,10 +67,10 @@ for page, body in re.findall(r"--- Page (\d+) ---\n(.*?)(?=--- Page |\Z)", md, f
     bodies[int(page)] = body
 printed = skeleton("".join(bodies.values()))
 
-parts = [book["istiadha"]["text"]]
-for r in [{**book["istiadha"], "ayahs": []}] + records:
+parts = [book["istiadhah"]["text"]]
+for r in [{**book["istiadhah"], "ayahs": []}] + records:
     parts += [a["text"] for a in r["ayahs"]]
-    for m in r["meanings"]:
+    for m in r["word_meanings"]:
         parts += [m["word"] or "", m["meaning"]]
     parts += r["reflections"]
 stored = skeleton("".join(parts))
@@ -80,8 +96,8 @@ def balanced(text):
 
 check([r["id"] for r in records] == list(range(1, len(records) + 1)), "تسلسل المعرّفات")
 for r in records:
-    check(r["reflections"] or r["meanings"], f"سجل بلا محتوى {r['reference']}")
-    for text in r["reflections"] + [m["meaning"] for m in r["meanings"]]:
+    check(r["reflections"] or r["word_meanings"], f"سجل بلا محتوى {r['reference']}")
+    for text in r["reflections"] + [m["meaning"] for m in r["word_meanings"]]:
         check(text and text == text.strip() and not re.search(r"\*\*|\[\^|^- |--- Page|\[صورة|\[نص", text), f"بقايا تنسيق {r['reference']}: {text[:60]}")
         check(balanced(text), f"قوس غير مغلق أو مغلق بغير نظيره {r['reference']}: {text[-60:]}")
     for text in r["reflections"]:
@@ -96,8 +112,9 @@ check(pages == sorted(pages) and set(pages) == set(range(1, 605)), "تسلسل �
 # ٥. ملفات السور هي الملف المجمع نفسه
 split = []
 for s in book["surahs"]:
-    data = json.loads((ROOT / "json" / "surahs" / f"{s['number']:03}.json").read_text(encoding="utf-8"))
-    check(data["surah"] == s and data["book"] == book["book"], f"رأس ملف السورة {s['number']}")
+    data = json.loads((ROOT / "json" / "surahs" / f"{s['surah_number']:03}.json").read_text(encoding="utf-8"))
+    check(data["surah"] == s and all(data[k] == book[k] for k in ("schema_version", "book", "quran_text")), f"رأس ملف السورة {s['surah_number']}")
+    validate(data, f"سورة {s['surah_number']}")
     split += data["records"]
 check(split == records, "ملفات السور تخالف الملف المجمع")
 

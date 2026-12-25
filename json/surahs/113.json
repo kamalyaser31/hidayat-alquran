@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 113,
+    "surah_number": 113,
     "name": "الفلق",
     "ayah_count": 5
   },
@@ -22,17 +30,16 @@
     {
       "id": 5306,
       "reference": "113:1",
-      "surah": 113,
-      "ayah_from": 1,
-      "ayah_to": 1,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ"
+          "ayah_key": "113:1",
+          "surah_number": 113,
+          "ayah_number": 1,
+          "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "ٱلۡفَلَقِ",
           "meaning": "الصُّبح."
@@ -49,17 +56,16 @@
     {
       "id": 5307,
       "reference": "113:2",
-      "surah": 113,
-      "ayah_from": 2,
-      "ayah_to": 2,
-      "partial": false,
       "ayahs": [
         {
-          "number": 2,
-          "text": "مِن شَرِّ مَا خَلَقَ"
+          "ayah_key": "113:2",
+          "surah_number": 113,
+          "ayah_number": 2,
+          "text": "مِن شَرِّ مَا خَلَقَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "خلق الله الخيرَ والشرَّ ابتلاءً لعباده وفتنة، ومن تمام فضله أنه علَّمهم سبُلَ النجاة من الشُّرور؛ بالتحصن بالأذكار والتعاويذ.",
         "من أكبر الخطأ الغفلةُ عن الأذكار، وتجاهلُ أنَّ الله يحفظنا بها من الشُّرور، قال ابن القيِّم: (حاجة العبد إلى المعوِّذات أشدُّ من حاجته إلى الطَّعام واللِّباس)."
@@ -71,17 +77,16 @@
     {
       "id": 5308,
       "reference": "113:3",
-      "surah": 113,
-      "ayah_from": 3,
-      "ayah_to": 3,
-      "partial": false,
       "ayahs": [
         {
-          "number": 3,
-          "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+          "ayah_key": "113:3",
+          "surah_number": 113,
+          "ayah_number": 3,
+          "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "إِذَا وَقَبَ",
           "meaning": "إذا دخلَ ظَلامُه وانتشر."
@@ -98,21 +103,23 @@
     {
       "id": 5309,
       "reference": "113:4-5",
-      "surah": 113,
-      "ayah_from": 4,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 4,
-          "text": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ"
+          "ayah_key": "113:4",
+          "surah_number": 113,
+          "ayah_number": 4,
+          "text": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ",
+          "is_complete": true
         },
         {
-          "number": 5,
-          "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+          "ayah_key": "113:5",
+          "surah_number": 113,
+          "ayah_number": 5,
+          "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "جعل الله الكفر والسِّحر قرينَين؛ ﴿وَمَا كَفَرَ سُلَيۡمَٰنُ وَلَٰكِنَّ ٱلشَّيَٰطِينَ كَفَرُواْ يُعَلِّمُونَ ٱلنَّاسَ ٱلسِّحۡرَ﴾ أعاذنا الله من السِّحر والسَّحَرة.",
         "الحاسد عدوُّ نعمة الله تعالى، وحسبُه ضلالًا وخِذلانًا أن الله أثبتَ له الشرَّ وأمرنا بالاستعاذة منه، كما أمرنا بالاستعاذة من الشيطان.",

@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 100,
+    "surah_number": 100,
     "name": "العاديات",
     "ayah_count": 11
   },
@@ -22,33 +30,44 @@
     {
       "id": 5255,
       "reference": "100:1-5",
-      "surah": 100,
-      "ayah_from": 1,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "وَٱلۡعَٰدِيَٰتِ ضَبۡحࣰا"
+          "ayah_key": "100:1",
+          "surah_number": 100,
+          "ayah_number": 1,
+          "text": "وَٱلۡعَٰدِيَٰتِ ضَبۡحࣰا",
+          "is_complete": true
         },
         {
-          "number": 2,
-          "text": "فَٱلۡمُورِيَٰتِ قَدۡحࣰا"
+          "ayah_key": "100:2",
+          "surah_number": 100,
+          "ayah_number": 2,
+          "text": "فَٱلۡمُورِيَٰتِ قَدۡحࣰا",
+          "is_complete": true
         },
         {
-          "number": 3,
-          "text": "فَٱلۡمُغِيرَٰتِ صُبۡحࣰا"
+          "ayah_key": "100:3",
+          "surah_number": 100,
+          "ayah_number": 3,
+          "text": "فَٱلۡمُغِيرَٰتِ صُبۡحࣰا",
+          "is_complete": true
         },
         {
-          "number": 4,
-          "text": "فَأَثَرۡنَ بِهِۦ نَقۡعࣰا"
+          "ayah_key": "100:4",
+          "surah_number": 100,
+          "ayah_number": 4,
+          "text": "فَأَثَرۡنَ بِهِۦ نَقۡعࣰا",
+          "is_complete": true
         },
         {
-          "number": 5,
-          "text": "فَوَسَطۡنَ بِهِۦ جَمۡعًا"
+          "ayah_key": "100:5",
+          "surah_number": 100,
+          "ayah_number": 5,
+          "text": "فَوَسَطۡنَ بِهِۦ جَمۡعًا",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "وَٱلۡعَٰدِيَٰتِ ضَبۡحࣰا",
           "meaning": "قسَمٌ بالخَيلِ الجاريةِ في سَبيلِ الله، حينَ يظهَرُ صَوتُها من سُرعةِ عَدْوِها."
@@ -79,21 +98,23 @@
     {
       "id": 5256,
       "reference": "100:6-7",
-      "surah": 100,
-      "ayah_from": 6,
-      "ayah_to": 7,
-      "partial": false,
       "ayahs": [
         {
-          "number": 6,
-          "text": "إِنَّ ٱلۡإِنسَٰنَ لِرَبِّهِۦ لَكَنُودࣱ"
+          "ayah_key": "100:6",
+          "surah_number": 100,
+          "ayah_number": 6,
+          "text": "إِنَّ ٱلۡإِنسَٰنَ لِرَبِّهِۦ لَكَنُودࣱ",
+          "is_complete": true
         },
         {
-          "number": 7,
-          "text": "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدࣱ"
+          "ayah_key": "100:7",
+          "surah_number": 100,
+          "ayah_number": 7,
+          "text": "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدࣱ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "قال الفُضَيل بن عياض: (الكَنود هو من أنسَته الخَصلةُ الواحدة من الإساءة الخصالَ الكثيرة من الإحسان). فكن لله شكورا، ولا تكن كفورا.",
         "أيها الإنسانُ إنك مغمورٌ بألطاف ربِّك، ولا غِنى لك عن أفضاله طرفةَ عين، فلا تجعل من عُقوقك وفسوقكْ، شاهدًا على جُحودك وكنودكْ."
@@ -105,17 +126,16 @@
     {
       "id": 5257,
       "reference": "100:8",
-      "surah": 100,
-      "ayah_from": 8,
-      "ayah_to": 8,
-      "partial": false,
       "ayahs": [
         {
-          "number": 8,
-          "text": "وَإِنَّهُۥ لِحُبِّ ٱلۡخَيۡرِ لَشَدِيدٌ"
+          "ayah_key": "100:8",
+          "surah_number": 100,
+          "ayah_number": 8,
+          "text": "وَإِنَّهُۥ لِحُبِّ ٱلۡخَيۡرِ لَشَدِيدٌ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "حبُّ المال غريزةٌ مركوزة في جِبِلَّة الإنسان، تقبُح حينما يقدِّم العبد شهَوات نفسه على حقِّ ربِّه، فاحذر أن يُطغيَك حبُّ المال ويُوديَ بك في هُوَّة الجحود.",
         "قال ﷺ: «ما الفقرَ أخشى عليكم، ولكنِّي أخشى أن تُبسَطَ عليكم الدنيا كما بُسطَت على مَن كان قبلَكُم، فتَنافَسوها كما تَنافَسوها، وتُهلِكَكم كما أهلكَتهُم». فتأمَّل يا رعاكَ الله."
@@ -127,17 +147,16 @@
     {
       "id": 5258,
       "reference": "100:9",
-      "surah": 100,
-      "ayah_from": 9,
-      "ayah_to": 9,
-      "partial": false,
       "ayahs": [
         {
-          "number": 9,
-          "text": "۞ أَفَلَا يَعۡلَمُ إِذَا بُعۡثِرَ مَا فِي ٱلۡقُبُورِ"
+          "ayah_key": "100:9",
+          "surah_number": 100,
+          "ayah_number": 9,
+          "text": "۞ أَفَلَا يَعۡلَمُ إِذَا بُعۡثِرَ مَا فِي ٱلۡقُبُورِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "مشهد البعثِ والحشر يصرفُ القلبَ عن إيثار الدنيا، وتعلُّق الآمال بالأموال، لتتعلَّق بما هو خيرٌ وأبقى، فلنحرِص على استحضاره دومًا."
       ],
@@ -148,17 +167,16 @@
     {
       "id": 5259,
       "reference": "100:10",
-      "surah": 100,
-      "ayah_from": 10,
-      "ayah_to": 10,
-      "partial": false,
       "ayahs": [
         {
-          "number": 10,
-          "text": "وَحُصِّلَ مَا فِي ٱلصُّدُورِ"
+          "ayah_key": "100:10",
+          "surah_number": 100,
+          "ayah_number": 10,
+          "text": "وَحُصِّلَ مَا فِي ٱلصُّدُورِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لولا البواعثُ في القلوب والإرادات، لما حصلت أفعالُ الجوارح، فلنعتَنِ بقلوبنا؛ لتكونَ رائدَنا إلى الطَّاعاتْ، قبل أن يُكشَفَ عمَّا فيها من سَوءاتْ."
       ],
@@ -169,17 +187,16 @@
     {
       "id": 5260,
       "reference": "100:11",
-      "surah": 100,
-      "ayah_from": 11,
-      "ayah_to": 11,
-      "partial": false,
       "ayahs": [
         {
-          "number": 11,
-          "text": "إِنَّ رَبَّهُم بِهِمۡ يَوۡمَئِذࣲ لَّخَبِيرُۢ"
+          "ayah_key": "100:11",
+          "surah_number": 100,
+          "ayah_number": 11,
+          "text": "إِنَّ رَبَّهُم بِهِمۡ يَوۡمَئِذࣲ لَّخَبِيرُۢ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "أين تفرُّ أيها العبدُ من الخبير بحركاتِكْ، العليم بسكناتِكْ، المحيط بسرِّك وعلانيتِكْ؟ هلَّا اتَّخذتَ إلى رضاه سبيلًا!"
       ],

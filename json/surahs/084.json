@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 84,
+    "surah_number": 84,
     "name": "الانشقاق",
     "ayah_count": 25
   },
@@ -22,21 +30,23 @@
     {
       "id": 5083,
       "reference": "84:1-2",
-      "surah": 84,
-      "ayah_from": 1,
-      "ayah_to": 2,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "إِذَا ٱلسَّمَآءُ ٱنشَقَّتۡ"
+          "ayah_key": "84:1",
+          "surah_number": 84,
+          "ayah_number": 1,
+          "text": "إِذَا ٱلسَّمَآءُ ٱنشَقَّتۡ",
+          "is_complete": true
         },
         {
-          "number": 2,
-          "text": "وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ"
+          "ayah_key": "84:2",
+          "surah_number": 84,
+          "ayah_number": 2,
+          "text": "وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "وَأَذِنَتۡ لِرَبِّهَا",
           "meaning": "أطاعَت لأمرِ ربِّها."
@@ -57,21 +67,23 @@
     {
       "id": 5084,
       "reference": "84:3-4",
-      "surah": 84,
-      "ayah_from": 3,
-      "ayah_to": 4,
-      "partial": false,
       "ayahs": [
         {
-          "number": 3,
-          "text": "وَإِذَا ٱلۡأَرۡضُ مُدَّتۡ"
+          "ayah_key": "84:3",
+          "surah_number": 84,
+          "ayah_number": 3,
+          "text": "وَإِذَا ٱلۡأَرۡضُ مُدَّتۡ",
+          "is_complete": true
         },
         {
-          "number": 4,
-          "text": "وَأَلۡقَتۡ مَا فِيهَا وَتَخَلَّتۡ"
+          "ayah_key": "84:4",
+          "surah_number": 84,
+          "ayah_number": 4,
+          "text": "وَأَلۡقَتۡ مَا فِيهَا وَتَخَلَّتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "الجبال الراسخة والمرتفعات الشاهقة والأبراج العالية كلُّها إلى فناء، حتى ترجعَ الأرض مستويةً ممتدَّة، ليس عليها شيءٌ مرتفع."
       ],
@@ -82,17 +94,16 @@
     {
       "id": 5085,
       "reference": "84:5",
-      "surah": 84,
-      "ayah_from": 5,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 5,
-          "text": "وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ"
+          "ayah_key": "84:5",
+          "surah_number": 84,
+          "ayah_number": 5,
+          "text": "وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "إذا كانت الأرضُ بجبالها الصَّلدة وصخورها الصمَّاء قد استجابت لربِّها، فكيف بمَن جعل الله له السَّمعَ والبصرَ والفؤادَ؟ ما أجدرَه بالاستجابة لربِّه وطاعته وتقواه!"
       ],
@@ -103,17 +114,16 @@
     {
       "id": 5086,
       "reference": "84:6",
-      "surah": 84,
-      "ayah_from": 6,
-      "ayah_to": 6,
-      "partial": false,
       "ayahs": [
         {
-          "number": 6,
-          "text": "يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدۡحࣰا فَمُلَٰقِيهِ"
+          "ayah_key": "84:6",
+          "surah_number": 84,
+          "ayah_number": 6,
+          "text": "يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدۡحࣰا فَمُلَٰقِيهِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "مَن أيقن أنه لا بدَّ أن يُعرَض على الملِك أفرغ جهدَه في العمل بما يحمَدُه عليه عند لقائه."
       ],
@@ -124,17 +134,16 @@
     {
       "id": 5087,
       "reference": "84:7",
-      "surah": 84,
-      "ayah_from": 7,
-      "ayah_to": 7,
-      "partial": false,
       "ayahs": [
         {
-          "number": 7,
-          "text": "فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ"
+          "ayah_key": "84:7",
+          "surah_number": 84,
+          "ayah_number": 7,
+          "text": "فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "الكتاب الذي ينبغي أن تنشغلَ به العمُرَ كلَّه، وتسطِّرَ فيه ما يبيِّض وجهَك عند ربِّك، هو كتابُ عملك، فاحرِص عليه تفُز."
       ],
@@ -145,21 +154,23 @@
     {
       "id": 5088,
       "reference": "84:8-9",
-      "surah": 84,
-      "ayah_from": 8,
-      "ayah_to": 9,
-      "partial": false,
       "ayahs": [
         {
-          "number": 8,
-          "text": "فَسَوۡفَ يُحَاسَبُ حِسَابࣰا يَسِيرࣰا"
+          "ayah_key": "84:8",
+          "surah_number": 84,
+          "ayah_number": 8,
+          "text": "فَسَوۡفَ يُحَاسَبُ حِسَابࣰا يَسِيرࣰا",
+          "is_complete": true
         },
         {
-          "number": 9,
-          "text": "وَيَنقَلِبُ إِلَىٰٓ أَهۡلِهِۦ مَسۡرُورࣰا"
+          "ayah_key": "84:9",
+          "surah_number": 84,
+          "ayah_number": 9,
+          "text": "وَيَنقَلِبُ إِلَىٰٓ أَهۡلِهِۦ مَسۡرُورࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "حسابُ المؤمنين هيِّنٌ يسير، تُبرَز فيه أعمالُهم الصالحة، ويظهر لطفُ ربِّهم بهم بغُفران ذنوبهم، فيفرحون ويسعَدون.",
         "ما ظنُّكم بامرئٍ تُمحى سيِّئاته، ويُثاب بحسَناته دفعةً واحدة، هل يعدِلُ فرحَه بذلك فرحٌ وحُبور؟"
@@ -171,25 +182,30 @@
     {
       "id": 5089,
       "reference": "84:10-12",
-      "surah": 84,
-      "ayah_from": 10,
-      "ayah_to": 12,
-      "partial": false,
       "ayahs": [
         {
-          "number": 10,
-          "text": "وَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ وَرَآءَ ظَهۡرِهِۦ"
+          "ayah_key": "84:10",
+          "surah_number": 84,
+          "ayah_number": 10,
+          "text": "وَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ وَرَآءَ ظَهۡرِهِۦ",
+          "is_complete": true
         },
         {
-          "number": 11,
-          "text": "فَسَوۡفَ يَدۡعُواْ ثُبُورࣰا"
+          "ayah_key": "84:11",
+          "surah_number": 84,
+          "ayah_number": 11,
+          "text": "فَسَوۡفَ يَدۡعُواْ ثُبُورࣰا",
+          "is_complete": true
         },
         {
-          "number": 12,
-          "text": "وَيَصۡلَىٰ سَعِيرًا"
+          "ayah_key": "84:12",
+          "surah_number": 84,
+          "ayah_number": 12,
+          "text": "وَيَصۡلَىٰ سَعِيرًا",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "يَدۡعُواْ ثُبُورࣰا",
           "meaning": "يَدعُو بالهَلاكِ قائِلًا: واثُبُوراه!"
@@ -206,21 +222,23 @@
     {
       "id": 5090,
       "reference": "84:13-14",
-      "surah": 84,
-      "ayah_from": 13,
-      "ayah_to": 14,
-      "partial": false,
       "ayahs": [
         {
-          "number": 13,
-          "text": "إِنَّهُۥ كَانَ فِيٓ أَهۡلِهِۦ مَسۡرُورًا"
+          "ayah_key": "84:13",
+          "surah_number": 84,
+          "ayah_number": 13,
+          "text": "إِنَّهُۥ كَانَ فِيٓ أَهۡلِهِۦ مَسۡرُورًا",
+          "is_complete": true
         },
         {
-          "number": 14,
-          "text": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ"
+          "ayah_key": "84:14",
+          "surah_number": 84,
+          "ayah_number": 14,
+          "text": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "لَّن يَحُورَ",
           "meaning": "لَن يَرجِعَ إلى اللهِ ليُحاسِبَه."
@@ -238,17 +256,16 @@
     {
       "id": 5091,
       "reference": "84:15",
-      "surah": 84,
-      "ayah_from": 15,
-      "ayah_to": 15,
-      "partial": false,
       "ayahs": [
         {
-          "number": 15,
-          "text": "بَلَىٰٓۚ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيرࣰا"
+          "ayah_key": "84:15",
+          "surah_number": 84,
+          "ayah_number": 15,
+          "text": "بَلَىٰٓۚ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيرࣰا",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "بصرُ الله سبحانه بعباده يأبى أن يتركَهم بلا حسابٍ ولا عقاب، فأرِ ربَّك منك ما يُرضيه، لتفوزَ منه بما يُرضيك.",
         "مآلُكَ إلى الله أيها العبدُ شئتَ أو أبيت، وهو خبيرٌ بأحوالكْ، بصيرٌ بأعمالكْ، فاتَّقِ الله في نفسِك وآمالكْ، لتكونَ من الفالحين."
@@ -260,25 +277,30 @@
     {
       "id": 5092,
       "reference": "84:16-18",
-      "surah": 84,
-      "ayah_from": 16,
-      "ayah_to": 18,
-      "partial": false,
       "ayahs": [
         {
-          "number": 16,
-          "text": "فَلَآ أُقۡسِمُ بِٱلشَّفَقِ"
+          "ayah_key": "84:16",
+          "surah_number": 84,
+          "ayah_number": 16,
+          "text": "فَلَآ أُقۡسِمُ بِٱلشَّفَقِ",
+          "is_complete": true
         },
         {
-          "number": 17,
-          "text": "وَٱلَّيۡلِ وَمَا وَسَقَ"
+          "ayah_key": "84:17",
+          "surah_number": 84,
+          "ayah_number": 17,
+          "text": "وَٱلَّيۡلِ وَمَا وَسَقَ",
+          "is_complete": true
         },
         {
-          "number": 18,
-          "text": "وَٱلۡقَمَرِ إِذَا ٱتَّسَقَ"
+          "ayah_key": "84:18",
+          "surah_number": 84,
+          "ayah_number": 18,
+          "text": "وَٱلۡقَمَرِ إِذَا ٱتَّسَقَ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "وَسَقَ",
           "meaning": "جَمَعَ."
@@ -300,17 +322,16 @@
     {
       "id": 5093,
       "reference": "84:19",
-      "surah": 84,
-      "ayah_from": 19,
-      "ayah_to": 19,
-      "partial": false,
       "ayahs": [
         {
-          "number": 19,
-          "text": "لَتَرۡكَبُنَّ طَبَقًا عَن طَبَقࣲ"
+          "ayah_key": "84:19",
+          "surah_number": 84,
+          "ayah_number": 19,
+          "text": "لَتَرۡكَبُنَّ طَبَقًا عَن طَبَقࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "حياتك أيها الإنسان رحلةٌ تنتقل فيها من طَورٍ إلى طَور، فما أحسنَ أن تتزوَّدَ لها؛ ﴿وَتَزَوَّدُواْ فَإِنَّ خَيۡرَ ٱلزَّادِ ٱلتَّقۡوَىٰۖ وَٱتَّقُونِ يَٰٓأُوْلِي ٱلۡأَلۡبَٰبِ﴾."
       ],
@@ -321,21 +342,23 @@
     {
       "id": 5094,
       "reference": "84:20-21",
-      "surah": 84,
-      "ayah_from": 20,
-      "ayah_to": 21,
-      "partial": false,
       "ayahs": [
         {
-          "number": 20,
-          "text": "فَمَا لَهُمۡ لَا يُؤۡمِنُونَ"
+          "ayah_key": "84:20",
+          "surah_number": 84,
+          "ayah_number": 20,
+          "text": "فَمَا لَهُمۡ لَا يُؤۡمِنُونَ",
+          "is_complete": true
         },
         {
-          "number": 21,
-          "text": "وَإِذَا قُرِئَ عَلَيۡهِمُ ٱلۡقُرۡءَانُ لَا يَسۡجُدُونَۤ۩"
+          "ayah_key": "84:21",
+          "surah_number": 84,
+          "ayah_number": 21,
+          "text": "وَإِذَا قُرِئَ عَلَيۡهِمُ ٱلۡقُرۡءَانُ لَا يَسۡجُدُونَۤ۩",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "كيف ساغ لهم أن يتنكَّروا لفِطرتهم وأن يصمُّوا آذانهم عن همَسات قلوبهم؟ ولو استجابوا لفِطرتهم لما اختاروا من الإيمان بديلًا.",
         "ليتَهم أصغَوا إلى القرآن بأفئدتهم، إذن لسجَدوا لجلاله وعظَمته بأرواحهم قبل جباههِمْ، ولكنَّهم أعرضوا عنه ونكَصُوا على أعقابهِمْ."
@@ -347,17 +370,16 @@
     {
       "id": 5095,
       "reference": "84:22",
-      "surah": 84,
-      "ayah_from": 22,
-      "ayah_to": 22,
-      "partial": false,
       "ayahs": [
         {
-          "number": 22,
-          "text": "بَلِ ٱلَّذِينَ كَفَرُواْ يُكَذِّبُونَ"
+          "ayah_key": "84:22",
+          "surah_number": 84,
+          "ayah_number": 22,
+          "text": "بَلِ ٱلَّذِينَ كَفَرُواْ يُكَذِّبُونَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ليس كالتكذيب بالحقِّ سبيلٌ إلى الإمعان في طرُق الغَواية والباطل؛ ﴿إِنَّ ٱللَّهَ لَا يَهۡدِي مَنۡ هُوَ مُسۡرِفࣱ كَذَّابࣱ﴾."
       ],
@@ -368,17 +390,16 @@
     {
       "id": 5096,
       "reference": "84:23",
-      "surah": 84,
-      "ayah_from": 23,
-      "ayah_to": 23,
-      "partial": false,
       "ayahs": [
         {
-          "number": 23,
-          "text": "وَٱللَّهُ أَعۡلَمُ بِمَا يُوعُونَ"
+          "ayah_key": "84:23",
+          "surah_number": 84,
+          "ayah_number": 23,
+          "text": "وَٱللَّهُ أَعۡلَمُ بِمَا يُوعُونَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "صدرك وعاءُ خواطرك ونيَّاتك، وإن ربَّك لا يخفى عليه ما تُودعه فيه وما تُجنُّه عن عيون خَلقه، فلا تملأه إلا بطيِّب."
       ],
@@ -389,17 +410,16 @@
     {
       "id": 5097,
       "reference": "84:24",
-      "surah": 84,
-      "ayah_from": 24,
-      "ayah_to": 24,
-      "partial": false,
       "ayahs": [
         {
-          "number": 24,
-          "text": "فَبَشِّرۡهُم بِعَذَابٍ أَلِيمٍ"
+          "ayah_key": "84:24",
+          "surah_number": 84,
+          "ayah_number": 24,
+          "text": "فَبَشِّرۡهُم بِعَذَابٍ أَلِيمٍ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "هي بشرى تهكُّمٍ واستهزاءٍ بمَن جلب لنفسه السُّخريَّة بسوء عمله، وإنَّ من التهكُّم لَمَا هو أشدُّ لذعًا وإيلامًا من كلِّ عذاب!"
       ],
@@ -410,17 +430,16 @@
     {
       "id": 5098,
       "reference": "84:25",
-      "surah": 84,
-      "ayah_from": 25,
-      "ayah_to": 25,
-      "partial": false,
       "ayahs": [
         {
-          "number": 25,
-          "text": "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ لَهُمۡ أَجۡرٌ غَيۡرُ مَمۡنُونِۭ"
+          "ayah_key": "84:25",
+          "surah_number": 84,
+          "ayah_number": 25,
+          "text": "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ لَهُمۡ أَجۡرٌ غَيۡرُ مَمۡنُونِۭ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لذائذ الدنيا ومُتَعُها مهما طالت وتكاثرت فإنها إلى انقطاعٍ وفناءْ، أمَّا لذَّاتُ الآخرة ونعيمُها فإنها إلى دوامٍ ونماءْ، أفلا نعمل لها؟"
       ],

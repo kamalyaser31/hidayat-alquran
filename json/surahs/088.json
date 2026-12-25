@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 88,
+    "surah_number": 88,
     "name": "الغاشية",
     "ayah_count": 26
   },
@@ -22,17 +30,16 @@
     {
       "id": 5136,
       "reference": "88:1",
-      "surah": 88,
-      "ayah_from": 1,
-      "ayah_to": 1,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "هَلۡ أَتَىٰكَ حَدِيثُ ٱلۡغَٰشِيَةِ"
+          "ayah_key": "88:1",
+          "surah_number": 88,
+          "ayah_number": 1,
+          "text": "هَلۡ أَتَىٰكَ حَدِيثُ ٱلۡغَٰشِيَةِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "أنفع الأحاديث ما يُذكِّر بالآخرة التي تغشى الخلقَ جميعًا بأهوالها وأفزاعها؛ رجاءَ أن يستعدَّ لها ذَوو القلوب الحيَّة."
       ],
@@ -43,29 +50,37 @@
     {
       "id": 5137,
       "reference": "88:2-5",
-      "surah": 88,
-      "ayah_from": 2,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 2,
-          "text": "وُجُوهࣱ يَوۡمَئِذٍ خَٰشِعَةٌ"
+          "ayah_key": "88:2",
+          "surah_number": 88,
+          "ayah_number": 2,
+          "text": "وُجُوهࣱ يَوۡمَئِذٍ خَٰشِعَةٌ",
+          "is_complete": true
         },
         {
-          "number": 3,
-          "text": "عَامِلَةࣱ نَّاصِبَةࣱ"
+          "ayah_key": "88:3",
+          "surah_number": 88,
+          "ayah_number": 3,
+          "text": "عَامِلَةࣱ نَّاصِبَةࣱ",
+          "is_complete": true
         },
         {
-          "number": 4,
-          "text": "تَصۡلَىٰ نَارًا حَامِيَةࣰ"
+          "ayah_key": "88:4",
+          "surah_number": 88,
+          "ayah_number": 4,
+          "text": "تَصۡلَىٰ نَارًا حَامِيَةࣰ",
+          "is_complete": true
         },
         {
-          "number": 5,
-          "text": "تُسۡقَىٰ مِنۡ عَيۡنٍ ءَانِيَةࣲ"
+          "ayah_key": "88:5",
+          "surah_number": 88,
+          "ayah_number": 5,
+          "text": "تُسۡقَىٰ مِنۡ عَيۡنٍ ءَانِيَةࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "ءَانِيَةࣲ",
           "meaning": "شَديدةِ الحَرارة."
@@ -83,21 +98,23 @@
     {
       "id": 5138,
       "reference": "88:6-7",
-      "surah": 88,
-      "ayah_from": 6,
-      "ayah_to": 7,
-      "partial": false,
       "ayahs": [
         {
-          "number": 6,
-          "text": "لَّيۡسَ لَهُمۡ طَعَامٌ إِلَّا مِن ضَرِيعࣲ"
+          "ayah_key": "88:6",
+          "surah_number": 88,
+          "ayah_number": 6,
+          "text": "لَّيۡسَ لَهُمۡ طَعَامٌ إِلَّا مِن ضَرِيعࣲ",
+          "is_complete": true
         },
         {
-          "number": 7,
-          "text": "لَّا يُسۡمِنُ وَلَا يُغۡنِي مِن جُوعࣲ"
+          "ayah_key": "88:7",
+          "surah_number": 88,
+          "ayah_number": 7,
+          "text": "لَّا يُسۡمِنُ وَلَا يُغۡنِي مِن جُوعࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "ضَرِيعࣲ",
           "meaning": "نَبتٍ خَبيثٍ ذي شَوك."
@@ -113,21 +130,23 @@
     {
       "id": 5139,
       "reference": "88:8-9",
-      "surah": 88,
-      "ayah_from": 8,
-      "ayah_to": 9,
-      "partial": false,
       "ayahs": [
         {
-          "number": 8,
-          "text": "وُجُوهࣱ يَوۡمَئِذࣲ نَّاعِمَةࣱ"
+          "ayah_key": "88:8",
+          "surah_number": 88,
+          "ayah_number": 8,
+          "text": "وُجُوهࣱ يَوۡمَئِذࣲ نَّاعِمَةࣱ",
+          "is_complete": true
         },
         {
-          "number": 9,
-          "text": "لِّسَعۡيِهَا رَاضِيَةࣱ"
+          "ayah_key": "88:9",
+          "surah_number": 88,
+          "ayah_number": 9,
+          "text": "لِّسَعۡيِهَا رَاضِيَةࣱ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لا يحتاج أهل الجنَّة إلى أن تنطقَ ألسنتُهم بما يلقَون فيها من نعيم، فإنَّ وجوههم تنطِقُ بالسعادة والحبورْ، وتمام الرِّضا والسُّرورْ.",
         "النفوس الكبيرة تسعى في حياتها إلى السَّير على صراط ربِّها؛ لتكونَ راضيةً مطمئنَّة، وتُكافأَ في الجنَّات بسعادة لا مزيدَ عليها."
@@ -139,17 +158,16 @@
     {
       "id": 5140,
       "reference": "88:10",
-      "surah": 88,
-      "ayah_from": 10,
-      "ayah_to": 10,
-      "partial": false,
       "ayahs": [
         {
-          "number": 10,
-          "text": "فِي جَنَّةٍ عَالِيَةࣲ"
+          "ayah_key": "88:10",
+          "surah_number": 88,
+          "ayah_number": 10,
+          "text": "فِي جَنَّةٍ عَالِيَةࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "الجنَّة عاليةٌ بذاتها، عاليةٌ بما أعدَّه الله فيها من نعيمٍ لأهلها الذين علت نفوسُهم في الدنيا عن المعاصي والآثام، فاستحقُّوا فيها الرفعةَ والعلو."
       ],
@@ -160,17 +178,16 @@
     {
       "id": 5141,
       "reference": "88:11",
-      "surah": 88,
-      "ayah_from": 11,
-      "ayah_to": 11,
-      "partial": false,
       "ayahs": [
         {
-          "number": 11,
-          "text": "لَّا تَسۡمَعُ فِيهَا لَٰغِيَةࣰ"
+          "ayah_key": "88:11",
+          "surah_number": 88,
+          "ayah_number": 11,
+          "text": "لَّا تَسۡمَعُ فِيهَا لَٰغِيَةࣰ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "نزَّه الله جنَّته عن اللغو والعبث؛ إكرامًا لأهلها الذين شغلوا أعمارَهم بالحقِّ والجِدِّ، مترفِّعين عن اللغو والأباطيل."
       ],
@@ -181,17 +198,16 @@
     {
       "id": 5142,
       "reference": "88:12",
-      "surah": 88,
-      "ayah_from": 12,
-      "ayah_to": 12,
-      "partial": false,
       "ayahs": [
         {
-          "number": 12,
-          "text": "فِيهَا عَيۡنࣱ جَارِيَةࣱ"
+          "ayah_key": "88:12",
+          "surah_number": 88,
+          "ayah_number": 12,
+          "text": "فِيهَا عَيۡنࣱ جَارِيَةࣱ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "عيون الدنيا مآلها إلى نضُوبٍ وجفاف، أمَّا عيونُ الجنان فماؤها عذبٌ وافر لا ينضُب ولا يجف، ولمثل هذا فليعمَل العاملون."
       ],
@@ -202,21 +218,23 @@
     {
       "id": 5143,
       "reference": "88:13-14",
-      "surah": 88,
-      "ayah_from": 13,
-      "ayah_to": 14,
-      "partial": false,
       "ayahs": [
         {
-          "number": 13,
-          "text": "فِيهَا سُرُرࣱ مَّرۡفُوعَةࣱ"
+          "ayah_key": "88:13",
+          "surah_number": 88,
+          "ayah_number": 13,
+          "text": "فِيهَا سُرُرࣱ مَّرۡفُوعَةࣱ",
+          "is_complete": true
         },
         {
-          "number": 14,
-          "text": "وَأَكۡوَابࣱ مَّوۡضُوعَةࣱ"
+          "ayah_key": "88:14",
+          "surah_number": 88,
+          "ayah_number": 14,
+          "text": "وَأَكۡوَابࣱ مَّوۡضُوعَةࣱ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لمَّا كانت النفوسُ مجبولةً على حبِّ المتاع والأثاث، أعدَّ الله للمؤمنين في الجنَّة منه أنفسَه وأكملَه وأشرفَه."
       ],
@@ -227,21 +245,23 @@
     {
       "id": 5144,
       "reference": "88:15-16",
-      "surah": 88,
-      "ayah_from": 15,
-      "ayah_to": 16,
-      "partial": false,
       "ayahs": [
         {
-          "number": 15,
-          "text": "وَنَمَارِقُ مَصۡفُوفَةࣱ"
+          "ayah_key": "88:15",
+          "surah_number": 88,
+          "ayah_number": 15,
+          "text": "وَنَمَارِقُ مَصۡفُوفَةࣱ",
+          "is_complete": true
         },
         {
-          "number": 16,
-          "text": "وَزَرَابِيُّ مَبۡثُوثَةٌ"
+          "ayah_key": "88:16",
+          "surah_number": 88,
+          "ayah_number": 16,
+          "text": "وَزَرَابِيُّ مَبۡثُوثَةٌ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "وَنَمَارِقُ",
           "meaning": "وَسائِدُ."
@@ -261,17 +281,16 @@
     {
       "id": 5145,
       "reference": "88:17",
-      "surah": 88,
-      "ayah_from": 17,
-      "ayah_to": 17,
-      "partial": false,
       "ayahs": [
         {
-          "number": 17,
-          "text": "أَفَلَا يَنظُرُونَ إِلَى ٱلۡإِبِلِ كَيۡفَ خُلِقَتۡ"
+          "ayah_key": "88:17",
+          "surah_number": 88,
+          "ayah_number": 17,
+          "text": "أَفَلَا يَنظُرُونَ إِلَى ٱلۡإِبِلِ كَيۡفَ خُلِقَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "دعاهم الله إلى تأمُّل ألصق الكائنات ببيئتهم؛ ليقفوا على ما فيها من بديع صُنعِه، وفي هذا لفتٌ للمربِّين والدعاة إلى أهميَّة ضرب الأمثال المحسوسة في تقريب المعاني."
       ],
@@ -282,17 +301,16 @@
     {
       "id": 5146,
       "reference": "88:18",
-      "surah": 88,
-      "ayah_from": 18,
-      "ayah_to": 18,
-      "partial": false,
       "ayahs": [
         {
-          "number": 18,
-          "text": "وَإِلَى ٱلسَّمَآءِ كَيۡفَ رُفِعَتۡ"
+          "ayah_key": "88:18",
+          "surah_number": 88,
+          "ayah_number": 18,
+          "text": "وَإِلَى ٱلسَّمَآءِ كَيۡفَ رُفِعَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ما أكثرَ البدائعَ في السماء، ولكنَّ الله أمرنا بالتفكُّر في رفعها من غير عمَدٍ على عِظَمها واتِّساعها؛ للوقوف على كمال تدبيره سبحانه."
       ],
@@ -303,17 +321,16 @@
     {
       "id": 5147,
       "reference": "88:19",
-      "surah": 88,
-      "ayah_from": 19,
-      "ayah_to": 19,
-      "partial": false,
       "ayahs": [
         {
-          "number": 19,
-          "text": "وَإِلَى ٱلۡجِبَالِ كَيۡفَ نُصِبَتۡ"
+          "ayah_key": "88:19",
+          "surah_number": 88,
+          "ayah_number": 19,
+          "text": "وَإِلَى ٱلۡجِبَالِ كَيۡفَ نُصِبَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "حين ينظُر المرء إلى عظيم خَلق الله نظرةَ تفكُّرٍ وتأمُّل، يتملَّكه شعورٌ بضآلته وضَعفه، فيتواضَع لله ربِّه، ولا يتعالى على أحدٍ من خَلقه."
       ],
@@ -324,17 +341,16 @@
     {
       "id": 5148,
       "reference": "88:20",
-      "surah": 88,
-      "ayah_from": 20,
-      "ayah_to": 20,
-      "partial": false,
       "ayahs": [
         {
-          "number": 20,
-          "text": "وَإِلَى ٱلۡأَرۡضِ كَيۡفَ سُطِحَتۡ"
+          "ayah_key": "88:20",
+          "surah_number": 88,
+          "ayah_number": 20,
+          "text": "وَإِلَى ٱلۡأَرۡضِ كَيۡفَ سُطِحَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "هذه الأرضُ قد بسطَها الله ومهَّدها لأجلك أيها الإنسانُ، فإيَّاك أن تقابلَ نعمته بالجحود والكُفرانْ."
       ],
@@ -345,21 +361,23 @@
     {
       "id": 5149,
       "reference": "88:21-22",
-      "surah": 88,
-      "ayah_from": 21,
-      "ayah_to": 22,
-      "partial": false,
       "ayahs": [
         {
-          "number": 21,
-          "text": "فَذَكِّرۡ إِنَّمَآ أَنتَ مُذَكِّرࣱ"
+          "ayah_key": "88:21",
+          "surah_number": 88,
+          "ayah_number": 21,
+          "text": "فَذَكِّرۡ إِنَّمَآ أَنتَ مُذَكِّرࣱ",
+          "is_complete": true
         },
         {
-          "number": 22,
-          "text": "لَّسۡتَ عَلَيۡهِم بِمُصَيۡطِرٍ"
+          "ayah_key": "88:22",
+          "surah_number": 88,
+          "ayah_number": 22,
+          "text": "لَّسۡتَ عَلَيۡهِم بِمُصَيۡطِرٍ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ليس لك أيها الداعيةُ إكراهُ الناس على الإيمان، وما عليك إلا أن تعِظَ وتنصح، والله تعالى هو الهادي إلى سَواء السَّبيل.",
         "يقينُ الداعية والمربِّي أن الهداية بيد الله وحدَه يسلِّيه ويُذهب عنه الضِّيقَ من إعراض الناس عن دعوته."
@@ -371,21 +389,23 @@
     {
       "id": 5150,
       "reference": "88:23-24",
-      "surah": 88,
-      "ayah_from": 23,
-      "ayah_to": 24,
-      "partial": false,
       "ayahs": [
         {
-          "number": 23,
-          "text": "إِلَّا مَن تَوَلَّىٰ وَكَفَرَ"
+          "ayah_key": "88:23",
+          "surah_number": 88,
+          "ayah_number": 23,
+          "text": "إِلَّا مَن تَوَلَّىٰ وَكَفَرَ",
+          "is_complete": true
         },
         {
-          "number": 24,
-          "text": "فَيُعَذِّبُهُ ٱللَّهُ ٱلۡعَذَابَ ٱلۡأَكۡبَرَ"
+          "ayah_key": "88:24",
+          "surah_number": 88,
+          "ayah_number": 24,
+          "text": "فَيُعَذِّبُهُ ٱللَّهُ ٱلۡعَذَابَ ٱلۡأَكۡبَرَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "الإعراض عن الحقِّ والتولِّي عنه والهرَب منه يُفضي إلى الضَّلال والكفر، والسعيد مَن أقبل على الحقِّ بقلبه قبل جوارحه."
       ],
@@ -396,21 +416,23 @@
     {
       "id": 5151,
       "reference": "88:25-26",
-      "surah": 88,
-      "ayah_from": 25,
-      "ayah_to": 26,
-      "partial": false,
       "ayahs": [
         {
-          "number": 25,
-          "text": "إِنَّ إِلَيۡنَآ إِيَابَهُمۡ"
+          "ayah_key": "88:25",
+          "surah_number": 88,
+          "ayah_number": 25,
+          "text": "إِنَّ إِلَيۡنَآ إِيَابَهُمۡ",
+          "is_complete": true
         },
         {
-          "number": 26,
-          "text": "ثُمَّ إِنَّ عَلَيۡنَا حِسَابَهُم"
+          "ayah_key": "88:26",
+          "surah_number": 88,
+          "ayah_number": 26,
+          "text": "ثُمَّ إِنَّ عَلَيۡنَا حِسَابَهُم",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "اعملوا ليوم الإيابْ، فما منكم من أحدٍ إلا وسيكلِّمُه اللهُ يومَ الحسابْ، ليس بين الله وبينه تَرجُمان، فمَن استطاع أن يتَّقيَ النارَ ولو بكلمةٍ طيِّبة فليفعل."
       ],

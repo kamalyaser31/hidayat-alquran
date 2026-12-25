@@ -1,0 +1,331 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "بيانات كتب التدبر",
+  "description": "سكيمة واحدة لمستودعات «هدايات القرآن الكريم» و«أفياء الوحي» و«رسائل من القرآن». أسماء الحقول القرآنية من معيار مرقوم.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "book": {
+      "$ref": "#/$defs/book"
+    },
+    "quran_text": {
+      "$ref": "#/$defs/quran_text"
+    },
+    "istiadhah": {
+      "$ref": "#/$defs/istiadhah"
+    },
+    "surah": {
+      "$ref": "#/$defs/surah"
+    },
+    "surahs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/surah"
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "book",
+    "quran_text",
+    "records"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "book": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtitle": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "isbn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "pdf_page_offset": {
+          "type": "integer",
+          "description": "رقم صفحة ملف PDF ناقص الرقم المطبوع"
+        }
+      },
+      "required": [
+        "title",
+        "subtitle",
+        "author",
+        "publisher",
+        "edition",
+        "isbn",
+        "pdf_page_offset"
+      ],
+      "additionalProperties": false
+    },
+    "quran_text": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1
+        },
+        "riwayah": {
+          "const": "hafs_an_asim"
+        },
+        "ayah_numbering_system": {
+          "const": "kufi"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "package": {
+          "type": "string",
+          "minLength": 1
+        },
+        "package_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "obtained_from": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "text_sha256_of": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "name",
+        "publisher",
+        "riwayah",
+        "ayah_numbering_system",
+        "version",
+        "package",
+        "package_sha256",
+        "obtained_from",
+        "text_sha256",
+        "text_sha256_of"
+      ],
+      "additionalProperties": false
+    },
+    "surah": {
+      "type": "object",
+      "properties": {
+        "surah_number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 114
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ayah_count": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "surah_number",
+        "name",
+        "ayah_count"
+      ],
+      "additionalProperties": false
+    },
+    "ayah": {
+      "type": "object",
+      "properties": {
+        "ayah_key": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]{0,2}:[1-9][0-9]{0,2}$"
+        },
+        "surah_number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 114
+        },
+        "ayah_number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 286
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "is_complete": {
+          "type": "boolean",
+          "description": "true إذا كان النص آية كاملة، وfalse إذا كان جزءًا منها"
+        }
+      },
+      "required": [
+        "ayah_key",
+        "surah_number",
+        "ayah_number",
+        "text",
+        "is_complete"
+      ],
+      "additionalProperties": false
+    },
+    "word_meaning": {
+      "type": "object",
+      "properties": {
+        "word": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "null إذا كان المعنى للآية كلها"
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "word",
+        "meaning"
+      ],
+      "additionalProperties": false
+    },
+    "istiadhah": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "word_meanings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/word_meaning"
+          }
+        },
+        "reflections": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "text",
+        "word_meanings",
+        "reflections",
+        "pages"
+      ],
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reference": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]+:[0-9]+(-[0-9]+|(;[0-9]+:[0-9]+)+)?$",
+          "description": "آية 2:255، أو آيات متتابعة 75:22-23، أو عبارة تكررت في آيات متفرقة 12:18;12:83، أو null إن لم يُربط السجل بآية"
+        },
+        "ayahs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ayah"
+          }
+        },
+        "word_meanings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/word_meaning"
+          }
+        },
+        "reflections": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 1,
+          "description": "أرقام الصفحات المطبوعة في الكتاب"
+        }
+      },
+      "required": [
+        "id",
+        "reference",
+        "ayahs",
+        "word_meanings",
+        "reflections",
+        "pages"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

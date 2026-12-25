@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 109,
+    "surah_number": 109,
     "name": "الكافرون",
     "ayah_count": 6
   },
@@ -22,21 +30,23 @@
     {
       "id": 5293,
       "reference": "109:1-2",
-      "surah": 109,
-      "ayah_from": 1,
-      "ayah_to": 2,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "قُلۡ يَٰٓأَيُّهَا ٱلۡكَٰفِرُونَ"
+          "ayah_key": "109:1",
+          "surah_number": 109,
+          "ayah_number": 1,
+          "text": "قُلۡ يَٰٓأَيُّهَا ٱلۡكَٰفِرُونَ",
+          "is_complete": true
         },
         {
-          "number": 2,
-          "text": "لَآ أَعۡبُدُ مَا تَعۡبُدُونَ"
+          "ayah_key": "109:2",
+          "surah_number": 109,
+          "ayah_number": 2,
+          "text": "لَآ أَعۡبُدُ مَا تَعۡبُدُونَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "قال ابنُ عبَّاس رضي الله عنهما: ليس في القرآن أشدُّ غيظًا لإبليسَ من سورة الكافرون؛ لأنها توحيدٌ خالص، وبراءةٌ من الشِّرك.",
         "كن صريحًا في نصرة الحقِّ، جريئًا في ردِّ الباطل، ولا تخشَ في الله لومةَ لائم، واجعل شعارك في الحياة: لا للمُداهنة؛ ﴿وَدُّواْ لَوۡ تُدۡهِنُ فَيُدۡهِنُونَ﴾."
@@ -48,25 +58,30 @@
     {
       "id": 5294,
       "reference": "109:3-5",
-      "surah": 109,
-      "ayah_from": 3,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 3,
-          "text": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ"
+          "ayah_key": "109:3",
+          "surah_number": 109,
+          "ayah_number": 3,
+          "text": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+          "is_complete": true
         },
         {
-          "number": 4,
-          "text": "وَلَآ أَنَا۠ عَابِدࣱ مَّا عَبَدتُّمۡ"
+          "ayah_key": "109:4",
+          "surah_number": 109,
+          "ayah_number": 4,
+          "text": "وَلَآ أَنَا۠ عَابِدࣱ مَّا عَبَدتُّمۡ",
+          "is_complete": true
         },
         {
-          "number": 5,
-          "text": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ"
+          "ayah_key": "109:5",
+          "surah_number": 109,
+          "ayah_number": 5,
+          "text": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "أهلُ الباطل لا يقتدون بأوامرِ الله وشرعِه، لا في الحال ولا في الاستقبالْ، فهم مصرُّون أبدًا على الغَيِّ والضَّلالْ، فلا تَلِن لهم ولا تُدارِهم."
       ],
@@ -77,17 +92,16 @@
     {
       "id": 5295,
       "reference": "109:6",
-      "surah": 109,
-      "ayah_from": 6,
-      "ayah_to": 6,
-      "partial": false,
       "ayahs": [
         {
-          "number": 6,
-          "text": "لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ"
+          "ayah_key": "109:6",
+          "surah_number": 109,
+          "ayah_number": 6,
+          "text": "لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ليس في هذا إقرارٌ لهم على كفرهم؛ ولكنَّه بيانٌ أنَّ الإسلام لا ينبغي أن يُشابَ بكفر؛ ﴿وَمَن يَبۡتَغِ غَيۡرَ ٱلۡإِسۡلَٰمِ دِينࣰا فَلَن يُقۡبَلَ مِنۡهُ وَهُوَ فِي ٱلۡأٓخِرَةِ مِنَ ٱلۡخَٰسِرِينَ﴾.",
         "مُفاصلة أهل الكفر والفجور في المسمَّيات الشرعيَّة ضرورةٌ حتميَّة؛ لئلَّا يلتبسَ الحقُّ بالباطل، والهدى بالضَّلال، والإسلام بالكفر.",

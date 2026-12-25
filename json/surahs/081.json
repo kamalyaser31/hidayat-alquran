@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 81,
+    "surah_number": 81,
     "name": "التكوير",
     "ayah_count": 29
   },
@@ -22,17 +30,16 @@
     {
       "id": 5027,
       "reference": "81:1",
-      "surah": 81,
-      "ayah_from": 1,
-      "ayah_to": 1,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "إِذَا ٱلشَّمۡسُ كُوِّرَتۡ"
+          "ayah_key": "81:1",
+          "surah_number": 81,
+          "ayah_number": 1,
+          "text": "إِذَا ٱلشَّمۡسُ كُوِّرَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "قال ﷺ: «من سرَّه أن ينظرَ إلى القيامة رأيَ العين فليقرأ: ﴿إِذَا ٱلشَّمۡسُ كُوِّرَتۡ﴾، و﴿إِذَا ٱلسَّمَآءُ ٱنفَطَرَتۡ﴾، و﴿إِذَا ٱلسَّمَآءُ ٱنشَقَّتۡ﴾».",
         "كلُّ يوم تغرُب فيه الشمسُ تذكِّر المؤمنَ بيوم الأفول الكبير الذي لا إشراقَ بعده، وإنْ هو إلا الحسابُ والجزاء."
@@ -44,21 +51,23 @@
     {
       "id": 5028,
       "reference": "81:2-3",
-      "surah": 81,
-      "ayah_from": 2,
-      "ayah_to": 3,
-      "partial": false,
       "ayahs": [
         {
-          "number": 2,
-          "text": "وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتۡ"
+          "ayah_key": "81:2",
+          "surah_number": 81,
+          "ayah_number": 2,
+          "text": "وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتۡ",
+          "is_complete": true
         },
         {
-          "number": 3,
-          "text": "وَإِذَا ٱلۡجِبَالُ سُيِّرَتۡ"
+          "ayah_key": "81:3",
+          "surah_number": 81,
+          "ayah_number": 3,
+          "text": "وَإِذَا ٱلۡجِبَالُ سُيِّرَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "ٱنكَدَرَتۡ",
           "meaning": "تناثَرَت، وذهبَ نورُها."
@@ -74,17 +83,16 @@
     {
       "id": 5029,
       "reference": "81:4",
-      "surah": 81,
-      "ayah_from": 4,
-      "ayah_to": 4,
-      "partial": false,
       "ayahs": [
         {
-          "number": 4,
-          "text": "وَإِذَا ٱلۡعِشَارُ عُطِّلَتۡ"
+          "ayah_key": "81:4",
+          "surah_number": 81,
+          "ayah_number": 4,
+          "text": "وَإِذَا ٱلۡعِشَارُ عُطِّلَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ما من نفيسٍ ثمين في الدنيا إلا وسيأتي وقتٌ يفقد فيه نفاستَه وقيمته، فالثمين حقًّا هو الباقي، ولا يبقى إلا الإيمانُ والعمل الصالح."
       ],
@@ -95,21 +103,23 @@
     {
       "id": 5030,
       "reference": "81:5-6",
-      "surah": 81,
-      "ayah_from": 5,
-      "ayah_to": 6,
-      "partial": false,
       "ayahs": [
         {
-          "number": 5,
-          "text": "وَإِذَا ٱلۡوُحُوشُ حُشِرَتۡ"
+          "ayah_key": "81:5",
+          "surah_number": 81,
+          "ayah_number": 5,
+          "text": "وَإِذَا ٱلۡوُحُوشُ حُشِرَتۡ",
+          "is_complete": true
         },
         {
-          "number": 6,
-          "text": "وَإِذَا ٱلۡبِحَارُ سُجِّرَتۡ"
+          "ayah_key": "81:6",
+          "surah_number": 81,
+          "ayah_number": 6,
+          "text": "وَإِذَا ٱلۡبِحَارُ سُجِّرَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "سُلبت الوحوش المفترسة وحشيَّتها وقسوتها، وذلَّت لربِّها في المحشر، فهل بعد ذلك يغترُّ أحدٌ بقوَّته وصحَّته وجماعته.",
         "من طبيعة الماء إطفاءُ النار، فما بالُ مياه البحار على سعَتها غدت نيرانًا تتأجَّج؟! أليس في ذلك دليلٌ على كمال قدرة الله وعظيم سُلطانه."
@@ -121,17 +131,16 @@
     {
       "id": 5031,
       "reference": "81:7",
-      "surah": 81,
-      "ayah_from": 7,
-      "ayah_to": 7,
-      "partial": false,
       "ayahs": [
         {
-          "number": 7,
-          "text": "وَإِذَا ٱلنُّفُوسُ زُوِّجَتۡ"
+          "ayah_key": "81:7",
+          "surah_number": 81,
+          "ayah_number": 7,
+          "text": "وَإِذَا ٱلنُّفُوسُ زُوِّجَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "زُوِّجَتۡ",
           "meaning": "قُرِنَت بأمثالِها ونظائرِها."
@@ -147,21 +156,23 @@
     {
       "id": 5032,
       "reference": "81:8-9",
-      "surah": 81,
-      "ayah_from": 8,
-      "ayah_to": 9,
-      "partial": false,
       "ayahs": [
         {
-          "number": 8,
-          "text": "وَإِذَا ٱلۡمَوۡءُۥدَةُ سُئِلَتۡ"
+          "ayah_key": "81:8",
+          "surah_number": 81,
+          "ayah_number": 8,
+          "text": "وَإِذَا ٱلۡمَوۡءُۥدَةُ سُئِلَتۡ",
+          "is_complete": true
         },
         {
-          "number": 9,
-          "text": "بِأَيِّ ذَنۢبࣲ قُتِلَتۡ"
+          "ayah_key": "81:9",
+          "surah_number": 81,
+          "ayah_number": 9,
+          "text": "بِأَيِّ ذَنۢبࣲ قُتِلَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "في توجيه السؤال إلى الموءودة بيانٌ لكمال الغَيظ على قاتلها حتى كان لا يستحقُّ أن يُخاطَبَ ويُسأل، وفيه تبكيتٌ له وتقريعٌ شديد."
       ],
@@ -172,17 +183,16 @@
     {
       "id": 5033,
       "reference": "81:10",
-      "surah": 81,
-      "ayah_from": 10,
-      "ayah_to": 10,
-      "partial": false,
       "ayahs": [
         {
-          "number": 10,
-          "text": "وَإِذَا ٱلصُّحُفُ نُشِرَتۡ"
+          "ayah_key": "81:10",
+          "surah_number": 81,
+          "ayah_number": 10,
+          "text": "وَإِذَا ٱلصُّحُفُ نُشِرَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "أسرارُنا التي طالما طوَيناها، وأعمالنا التي خبَّأناها، وعن أعين الناس أخفيناها، سيأتي يومٌ تُنشَر فيها وتُكشَف، لا يخفى على الله منها خافية."
       ],
@@ -193,17 +203,16 @@
     {
       "id": 5034,
       "reference": "81:11",
-      "surah": 81,
-      "ayah_from": 11,
-      "ayah_to": 11,
-      "partial": false,
       "ayahs": [
         {
-          "number": 11,
-          "text": "وَإِذَا ٱلسَّمَآءُ كُشِطَتۡ"
+          "ayah_key": "81:11",
+          "surah_number": 81,
+          "ayah_number": 11,
+          "text": "وَإِذَا ٱلسَّمَآءُ كُشِطَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "كُشِطَتۡ",
           "meaning": "قُلِعَت."
@@ -219,21 +228,23 @@
     {
       "id": 5035,
       "reference": "81:12-13",
-      "surah": 81,
-      "ayah_from": 12,
-      "ayah_to": 13,
-      "partial": false,
       "ayahs": [
         {
-          "number": 12,
-          "text": "وَإِذَا ٱلۡجَحِيمُ سُعِّرَتۡ"
+          "ayah_key": "81:12",
+          "surah_number": 81,
+          "ayah_number": 12,
+          "text": "وَإِذَا ٱلۡجَحِيمُ سُعِّرَتۡ",
+          "is_complete": true
         },
         {
-          "number": 13,
-          "text": "وَإِذَا ٱلۡجَنَّةُ أُزۡلِفَتۡ"
+          "ayah_key": "81:13",
+          "surah_number": 81,
+          "ayah_number": 13,
+          "text": "وَإِذَا ٱلۡجَنَّةُ أُزۡلِفَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "من رحمة الله بعباده تفظيعُ صورة الجحيم في عيونهم؛ وتنفيرهم منها، ليَجِدُّوا في الهرَب منها هربَهُم من السِّباع.",
         "لا يزال الأتقياء يتقرَّبون إلى ربِّهم بالصالحات في الدنيا حتَّى يقرِّبَ إليهم الجنَّةَ في الآخرة؛ تشريفًا لهم وتكريمًا."
@@ -245,17 +256,16 @@
     {
       "id": 5036,
       "reference": "81:14",
-      "surah": 81,
-      "ayah_from": 14,
-      "ayah_to": 14,
-      "partial": false,
       "ayahs": [
         {
-          "number": 14,
-          "text": "عَلِمَتۡ نَفۡسࣱ مَّآ أَحۡضَرَتۡ"
+          "ayah_key": "81:14",
+          "surah_number": 81,
+          "ayah_number": 14,
+          "text": "عَلِمَتۡ نَفۡسࣱ مَّآ أَحۡضَرَتۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "في الآخرة لا يحضُر مالٌ ولا متاعٌ ولا دارٌ ولا أرضٌ ولا منصبٌ ولا جاه، إنما تحضُر الأعمال، فطوبى لمَن وجد في صحيفته عملًا خيِّرًا رضيًّا."
       ],
@@ -266,21 +276,23 @@
     {
       "id": 5037,
       "reference": "81:15-16",
-      "surah": 81,
-      "ayah_from": 15,
-      "ayah_to": 16,
-      "partial": false,
       "ayahs": [
         {
-          "number": 15,
-          "text": "فَلَآ أُقۡسِمُ بِٱلۡخُنَّسِ"
+          "ayah_key": "81:15",
+          "surah_number": 81,
+          "ayah_number": 15,
+          "text": "فَلَآ أُقۡسِمُ بِٱلۡخُنَّسِ",
+          "is_complete": true
         },
         {
-          "number": 16,
-          "text": "ٱلۡجَوَارِ ٱلۡكُنَّسِ"
+          "ayah_key": "81:16",
+          "surah_number": 81,
+          "ayah_number": 16,
+          "text": "ٱلۡجَوَارِ ٱلۡكُنَّسِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "القسَم بالنجوم لفتٌ لأنظار البشَر إلى بديع خلق الله تعالى في الكون وجميل صُنعه، فتبارك الله ذو الفضل العظيم."
       ],
@@ -291,21 +303,23 @@
     {
       "id": 5038,
       "reference": "81:17-18",
-      "surah": 81,
-      "ayah_from": 17,
-      "ayah_to": 18,
-      "partial": false,
       "ayahs": [
         {
-          "number": 17,
-          "text": "وَٱلَّيۡلِ إِذَا عَسۡعَسَ"
+          "ayah_key": "81:17",
+          "surah_number": 81,
+          "ayah_number": 17,
+          "text": "وَٱلَّيۡلِ إِذَا عَسۡعَسَ",
+          "is_complete": true
         },
         {
-          "number": 18,
-          "text": "وَٱلصُّبۡحِ إِذَا تَنَفَّسَ"
+          "ayah_key": "81:18",
+          "surah_number": 81,
+          "ayah_number": 18,
+          "text": "وَٱلصُّبۡحِ إِذَا تَنَفَّسَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "إقبال الليل وإدبارُه يوقظان العقولَ وينبِّهان الأرواحَ إلى حقيقة مضيِّ الزمن وانقضاء العمُر، فيا فوزَ من ملأ عمُرَه بطاعة الله."
       ],
@@ -316,25 +330,30 @@
     {
       "id": 5039,
       "reference": "81:19-21",
-      "surah": 81,
-      "ayah_from": 19,
-      "ayah_to": 21,
-      "partial": false,
       "ayahs": [
         {
-          "number": 19,
-          "text": "إِنَّهُۥ لَقَوۡلُ رَسُولࣲ كَرِيمࣲ"
+          "ayah_key": "81:19",
+          "surah_number": 81,
+          "ayah_number": 19,
+          "text": "إِنَّهُۥ لَقَوۡلُ رَسُولࣲ كَرِيمࣲ",
+          "is_complete": true
         },
         {
-          "number": 20,
-          "text": "ذِي قُوَّةٍ عِندَ ذِي ٱلۡعَرۡشِ مَكِينࣲ"
+          "ayah_key": "81:20",
+          "surah_number": 81,
+          "ayah_number": 20,
+          "text": "ذِي قُوَّةٍ عِندَ ذِي ٱلۡعَرۡشِ مَكِينࣲ",
+          "is_complete": true
         },
         {
-          "number": 21,
-          "text": "مُّطَاعࣲ ثَمَّ أَمِينࣲ"
+          "ayah_key": "81:21",
+          "surah_number": 81,
+          "ayah_number": 21,
+          "text": "مُّطَاعࣲ ثَمَّ أَمِينࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "مَكِينࣲ",
           "meaning": "ذي مَكانةٍ رفيعةٍ عند الله."
@@ -354,21 +373,23 @@
     {
       "id": 5040,
       "reference": "81:22-23",
-      "surah": 81,
-      "ayah_from": 22,
-      "ayah_to": 23,
-      "partial": false,
       "ayahs": [
         {
-          "number": 22,
-          "text": "وَمَا صَاحِبُكُم بِمَجۡنُونࣲ"
+          "ayah_key": "81:22",
+          "surah_number": 81,
+          "ayah_number": 22,
+          "text": "وَمَا صَاحِبُكُم بِمَجۡنُونࣲ",
+          "is_complete": true
         },
         {
-          "number": 23,
-          "text": "وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ"
+          "ayah_key": "81:23",
+          "surah_number": 81,
+          "ayah_number": 23,
+          "text": "وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "الصُّحبة تقتضي الاطِّلاعَ على حقيقة الصاحب، ولا يجحَدُ فضلَ النبيِّ ﷺ مع طول صُحبته له إلا عنيدٌ مكابر."
       ],
@@ -379,21 +400,23 @@
     {
       "id": 5041,
       "reference": "81:24-25",
-      "surah": 81,
-      "ayah_from": 24,
-      "ayah_to": 25,
-      "partial": false,
       "ayahs": [
         {
-          "number": 24,
-          "text": "وَمَا هُوَ عَلَى ٱلۡغَيۡبِ بِضَنِينࣲ"
+          "ayah_key": "81:24",
+          "surah_number": 81,
+          "ayah_number": 24,
+          "text": "وَمَا هُوَ عَلَى ٱلۡغَيۡبِ بِضَنِينࣲ",
+          "is_complete": true
         },
         {
-          "number": 25,
-          "text": "وَمَا هُوَ بِقَوۡلِ شَيۡطَٰنࣲ رَّجِيمࣲ"
+          "ayah_key": "81:25",
+          "surah_number": 81,
+          "ayah_number": 25,
+          "text": "وَمَا هُوَ بِقَوۡلِ شَيۡطَٰنࣲ رَّجِيمࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "بِضَنِينࣲ",
           "meaning": "ببَخيلٍ في تبليغِ الوَحي."
@@ -409,17 +432,16 @@
     {
       "id": 5042,
       "reference": "81:26",
-      "surah": 81,
-      "ayah_from": 26,
-      "ayah_to": 26,
-      "partial": false,
       "ayahs": [
         {
-          "number": 26,
-          "text": "فَأَيۡنَ تَذۡهَبُونَ"
+          "ayah_key": "81:26",
+          "surah_number": 81,
+          "ayah_number": 26,
+          "text": "فَأَيۡنَ تَذۡهَبُونَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "قد علمتُم سبُلَ الرَّشاد والرَّخاءْ، فأين تذهبون بعيدًا منها إلى حيثُ التعاسةُ والشَّقاءْ؟"
       ],
@@ -430,17 +452,16 @@
     {
       "id": 5043,
       "reference": "81:27",
-      "surah": 81,
-      "ayah_from": 27,
-      "ayah_to": 27,
-      "partial": false,
       "ayahs": [
         {
-          "number": 27,
-          "text": "إِنۡ هُوَ إِلَّا ذِكۡرࣱ لِّلۡعَٰلَمِينَ"
+          "ayah_key": "81:27",
+          "surah_number": 81,
+          "ayah_number": 27,
+          "text": "إِنۡ هُوَ إِلَّا ذِكۡرࣱ لِّلۡعَٰلَمِينَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "على الدعاة مراعاةُ عالميَّة الإسلام واختلافُه عن بقيَّة الشرائع، وما أحراهم أن يتَّبعوا أحسنَ الوسائل وأحدثَها في تبليغ رسالته."
       ],
@@ -451,17 +472,16 @@
     {
       "id": 5044,
       "reference": "81:28",
-      "surah": 81,
-      "ayah_from": 28,
-      "ayah_to": 28,
-      "partial": false,
       "ayahs": [
         {
-          "number": 28,
-          "text": "لِمَن شَآءَ مِنكُمۡ أَن يَسۡتَقِيمَ"
+          "ayah_key": "81:28",
+          "surah_number": 81,
+          "ayah_number": 28,
+          "text": "لِمَن شَآءَ مِنكُمۡ أَن يَسۡتَقِيمَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "تربية الإرادة في النفس مَطلبٌ شريف، فإنَّ ترك المنكرات وفعلَ الطاعات يحتاجان إلى قوَّة إرادة."
       ],
@@ -472,17 +492,16 @@
     {
       "id": 5045,
       "reference": "81:29",
-      "surah": 81,
-      "ayah_from": 29,
-      "ayah_to": 29,
-      "partial": false,
       "ayahs": [
         {
-          "number": 29,
-          "text": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلۡعَٰلَمِينَ"
+          "ayah_key": "81:29",
+          "surah_number": 81,
+          "ayah_number": 29,
+          "text": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلۡعَٰلَمِينَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ما أحسنَ ما قاله الأوَّل: (يقيني يقيني)؛ فإنَّ يقينَك أيها العبدُ بأنه لا مشيئةَ لك إلا أن يشاء الله، يقيكَ أن تتوجَّهَ بطلب الهداية والخير من سواه."
       ],

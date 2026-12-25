@@ -308,13 +308,10 @@ class Builder:
         return {
             "id": number,
             "reference": raw["reference"],
-            "surah": raw["surah"],
-            "ayah_from": raw["range"][0],
-            "ayah_to": raw["range"][-1],
-            "partial": not all(p["whole"] for p in raw["pieces"]),
-            "ayahs": [{"number": p["number"], "text": p["text"]} for p in raw["pieces"]],
-            "meanings": [{"word": w and self.align(w, raw, "word"), "meaning": self.requote(m, raw, "meaning")}
-                         for w, m in raw["meanings"]],
+            "ayahs": [{"ayah_key": f"{raw['surah']}:{p['number']}", "surah_number": raw["surah"], "ayah_number": p["number"],
+                       "text": p["text"], "is_complete": p["whole"]} for p in raw["pieces"]],
+            "word_meanings": [{"word": w and self.align(w, raw, "word"), "meaning": self.requote(m, raw, "meaning")}
+                              for w, m in raw["meanings"]],
             "reflections": [self.requote(UNREADABLE.sub("", r), raw, "reflection") for r in raw["reflections"]],
             "pages": [p - PDF_OFFSET for p in raw["pages"]],
         }
@@ -323,11 +320,21 @@ class Builder:
         source = self.quran.meta["source"]
         text_hash = hashlib.sha256("\n".join(self.quran.text.values()).encode()).hexdigest()
         meta = {
-            "title": "هدايات القرآن الكريم",
-            "publisher": "معالم التدبر",
+            "schema_version": "1.0.0",
+            "book": {
+                "title": "هدايات القرآن الكريم",
+                "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+                "author": "فريق من المتخصصين والباحثين",
+                "publisher": "معالم التدبر",
+                "edition": None,
+                "isbn": None,
+                "pdf_page_offset": PDF_OFFSET,
+            },
             "quran_text": {
                 "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
                 "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+                "riwayah": "hafs_an_asim",
+                "ayah_numbering_system": "kufi",
                 "version": "3.0",
                 "package": source["package"],
                 "package_sha256": source["sha256"],
@@ -339,19 +346,19 @@ class Builder:
         raw = {**self.istiadha, "surah": 0, "range": [], "reference": "الاستعاذة"}
         istiadha = {
             "text": raw["green"][0],
-            "meanings": [{"word": w, "meaning": m} for w, m in raw["meanings"]],
+            "word_meanings": [{"word": w, "meaning": m} for w, m in raw["meanings"]],
             "reflections": [self.requote(r, raw, "reflection") for r in raw["reflections"]],
             "pages": [p - PDF_OFFSET for p in raw["pages"]],
         }
         surahs = []
         (OUT / "surahs").mkdir(parents=True, exist_ok=True)
         for s in range(1, 115):
-            records = [r for r in self.records if r["surah"] == s]
-            head = {"number": s, "name": self.titles[s], "ayah_count": self.quran.count(s)}
+            records = [r for r in self.records if r["ayahs"][0]["surah_number"] == s]
+            head = {"surah_number": s, "name": self.titles[s], "ayah_count": self.quran.count(s)}
             surahs.append(head)
-            dump(OUT / "surahs" / f"{s:03}.json", {"book": meta, "surah": head, "records": records})
+            dump(OUT / "surahs" / f"{s:03}.json", {**meta, "surah": head, "records": records})
         dump(OUT / "hidayat-alquran.json",
-             {"book": meta, "istiadha": istiadha, "surahs": surahs, "records": self.records})
+             {**meta, "istiadhah": istiadha, "surahs": surahs, "records": self.records})
         self.notes.sort(key=lambda n: n["page"])
         dump(OUT / "corrections.json", {
             kind: [{**n, "page": n["page"] - PDF_OFFSET} for n in notes]
@@ -368,6 +375,6 @@ if __name__ == "__main__":
     b.build()
     b.write()
     r = b.records
-    print("سجلات", len(r), "| معانٍ", sum(len(x["meanings"]) for x in r), "| هدايات", sum(len(x["reflections"]) for x in r))
+    print("سجلات", len(r), "| معانٍ", sum(len(x["word_meanings"]) for x in r), "| هدايات", sum(len(x["reflections"]) for x in r))
     print(dict(b.stats))
     print("تصحيحات", len(b.notes), "| اقتباسات بلا مطابقة", len(b.unmatched), "| اختلف ضبطها", len(b.differs))

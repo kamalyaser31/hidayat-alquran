@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 102,
+    "surah_number": 102,
     "name": "التكاثر",
     "ayah_count": 8
   },
@@ -22,21 +30,23 @@
     {
       "id": 5267,
       "reference": "102:1-2",
-      "surah": 102,
-      "ayah_from": 1,
-      "ayah_to": 2,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ"
+          "ayah_key": "102:1",
+          "surah_number": 102,
+          "ayah_number": 1,
+          "text": "أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ",
+          "is_complete": true
         },
         {
-          "number": 2,
-          "text": "حَتَّىٰ زُرۡتُمُ ٱلۡمَقَابِرَ"
+          "ayah_key": "102:2",
+          "surah_number": 102,
+          "ayah_number": 2,
+          "text": "حَتَّىٰ زُرۡتُمُ ٱلۡمَقَابِرَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لا يزال المرء يتمادى في التكاثُر والتفاخُر حتى يحلَّ الأجلْ، فيقطعَ الأملْ، ولا ينفع حينئذٍ إلا حُسن العملْ."
       ],
@@ -47,21 +57,23 @@
     {
       "id": 5268,
       "reference": "102:3-4",
-      "surah": 102,
-      "ayah_from": 3,
-      "ayah_to": 4,
-      "partial": false,
       "ayahs": [
         {
-          "number": 3,
-          "text": "كَلَّا سَوۡفَ تَعۡلَمُونَ"
+          "ayah_key": "102:3",
+          "surah_number": 102,
+          "ayah_number": 3,
+          "text": "كَلَّا سَوۡفَ تَعۡلَمُونَ",
+          "is_complete": true
         },
         {
-          "number": 4,
-          "text": "ثُمَّ كَلَّا سَوۡفَ تَعۡلَمُونَ"
+          "ayah_key": "102:4",
+          "surah_number": 102,
+          "ayah_number": 4,
+          "text": "ثُمَّ كَلَّا سَوۡفَ تَعۡلَمُونَ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "لو أنهم علموا علمًا صحيحًا لعقَلوا حقيقةَ الحياة الدنيا، وأنها عرَضٌ زائل، فتركوا التعلُّقَ بزَخارفها، والاستكثارَ من متاعها."
       ],
@@ -72,17 +84,16 @@
     {
       "id": 5269,
       "reference": "102:5",
-      "surah": 102,
-      "ayah_from": 5,
-      "ayah_to": 5,
-      "partial": false,
       "ayahs": [
         {
-          "number": 5,
-          "text": "كَلَّا لَوۡ تَعۡلَمُونَ عِلۡمَ ٱلۡيَقِينِ"
+          "ayah_key": "102:5",
+          "surah_number": 102,
+          "ayah_number": 5,
+          "text": "كَلَّا لَوۡ تَعۡلَمُونَ عِلۡمَ ٱلۡيَقِينِ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "عِلۡمَ ٱلۡيَقِينِ",
           "meaning": "حَقَّ العِلم."
@@ -98,21 +109,23 @@
     {
       "id": 5270,
       "reference": "102:6-7",
-      "surah": 102,
-      "ayah_from": 6,
-      "ayah_to": 7,
-      "partial": false,
       "ayahs": [
         {
-          "number": 6,
-          "text": "لَتَرَوُنَّ ٱلۡجَحِيمَ"
+          "ayah_key": "102:6",
+          "surah_number": 102,
+          "ayah_number": 6,
+          "text": "لَتَرَوُنَّ ٱلۡجَحِيمَ",
+          "is_complete": true
         },
         {
-          "number": 7,
-          "text": "ثُمَّ لَتَرَوُنَّهَا عَيۡنَ ٱلۡيَقِينِ"
+          "ayah_key": "102:7",
+          "surah_number": 102,
+          "ayah_number": 7,
+          "text": "ثُمَّ لَتَرَوُنَّهَا عَيۡنَ ٱلۡيَقِينِ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "عَيۡنَ ٱلۡيَقِينِ",
           "meaning": "يقينًا بلا رَيب."
@@ -128,17 +141,16 @@
     {
       "id": 5271,
       "reference": "102:8",
-      "surah": 102,
-      "ayah_from": 8,
-      "ayah_to": 8,
-      "partial": false,
       "ayahs": [
         {
-          "number": 8,
-          "text": "ثُمَّ لَتُسۡـَٔلُنَّ يَوۡمَئِذٍ عَنِ ٱلنَّعِيمِ"
+          "ayah_key": "102:8",
+          "surah_number": 102,
+          "ayah_number": 8,
+          "text": "ثُمَّ لَتُسۡـَٔلُنَّ يَوۡمَئِذٍ عَنِ ٱلنَّعِيمِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "ما من نعيمٍ آتاك الله إيَّاه إلَّا وستُسأل عنه؛ من عمُرٍ وشبابٍ وصحَّةٍ ومال، فيا خيبةَ مَن لم يقُم لله بحقِّ شُكره.",
         "إن الله لا يُعاقب عبادَه على ما آتاهم من نعيم، وإنما يعاقبهم على ما فرَّطوا به من شُكرٍ بترك المأمورْ، واقتراف المحذورْ.",

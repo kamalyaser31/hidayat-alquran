@@ -1,20 +1,28 @@
 {
+  "schema_version": "1.0.0",
   "book": {
     "title": "هدايات القرآن الكريم",
+    "subtitle": "صياغة معاصرة لأكثر من عشرة آلاف هداية",
+    "author": "فريق من المتخصصين والباحثين",
     "publisher": "معالم التدبر",
-    "quran_text": {
-      "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
-      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
-      "version": "3.0",
-      "package": "UthmanicHafs-v-3.0.zip",
-      "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
-      "obtained_from": "https://github.com/quran-ws/quran-text",
-      "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
-      "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
-    }
+    "edition": null,
+    "isbn": null,
+    "pdf_page_offset": 12
+  },
+  "quran_text": {
+    "name": "مصحف المدينة النبوية، رواية حفص عن عاصم",
+    "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "riwayah": "hafs_an_asim",
+    "ayah_numbering_system": "kufi",
+    "version": "3.0",
+    "package": "UthmanicHafs-v-3.0.zip",
+    "package_sha256": "cdec7341b7c684e7b8dd469c4b68988914d2784e924c7e6cbb9cb4b57c24f013",
+    "obtained_from": "https://github.com/quran-ws/quran-text",
+    "text_sha256": "00d532c88ad524599391471289f4988e52b086c4d162399328cc6cd40117be8f",
+    "text_sha256_of": "UTF-8، آية في كل سطر بترتيب المصحف، بلا تطبيع ولا BOM ولا سطر أخير"
   },
   "surah": {
-    "number": 80,
+    "surah_number": 80,
     "name": "عبس",
     "ayah_count": 42
   },
@@ -22,21 +30,23 @@
     {
       "id": 5011,
       "reference": "80:1-2",
-      "surah": 80,
-      "ayah_from": 1,
-      "ayah_to": 2,
-      "partial": false,
       "ayahs": [
         {
-          "number": 1,
-          "text": "عَبَسَ وَتَوَلَّىٰٓ"
+          "ayah_key": "80:1",
+          "surah_number": 80,
+          "ayah_number": 1,
+          "text": "عَبَسَ وَتَوَلَّىٰٓ",
+          "is_complete": true
         },
         {
-          "number": 2,
-          "text": "أَن جَآءَهُ ٱلۡأَعۡمَىٰ"
+          "ayah_key": "80:2",
+          "surah_number": 80,
+          "ayah_number": 2,
+          "text": "أَن جَآءَهُ ٱلۡأَعۡمَىٰ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "عاتب الله نبيَّه على لمحة عُبوسٍ ظهرت على قسَمات وجهه، فانظر إلى أيِّ مدًى أَولى الإسلامُ مراعاةَ مشاعر الضُّعفاء والمساكين.",
         "يا لها من تربيةٍ رفيعة فريدة؛ لا تعبِس حتى في وجه مَن لا يراك، لتوطِّنَ نفسَك أبدًا على السَّماحة والبِشر، وحُسن العِشرة والخُلق.",
@@ -49,21 +59,23 @@
     {
       "id": 5012,
       "reference": "80:3-4",
-      "surah": 80,
-      "ayah_from": 3,
-      "ayah_to": 4,
-      "partial": false,
       "ayahs": [
         {
-          "number": 3,
-          "text": "وَمَا يُدۡرِيكَ لَعَلَّهُۥ يَزَّكَّىٰٓ"
+          "ayah_key": "80:3",
+          "surah_number": 80,
+          "ayah_number": 3,
+          "text": "وَمَا يُدۡرِيكَ لَعَلَّهُۥ يَزَّكَّىٰٓ",
+          "is_complete": true
         },
         {
-          "number": 4,
-          "text": "أَوۡ يَذَّكَّرُ فَتَنفَعَهُ ٱلذِّكۡرَىٰٓ"
+          "ayah_key": "80:4",
+          "surah_number": 80,
+          "ayah_number": 4,
+          "text": "أَوۡ يَذَّكَّرُ فَتَنفَعَهُ ٱلذِّكۡرَىٰٓ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "في الجمع بين (يزكَّى) و(يذكَّر) إشارةٌ إلى ركنَي الرسالة العظيمة؛ فعلِ الطَّاعاتْ، واجتنابِ المُنكَراتْ.",
         "ينبغي أن تجعلَ غايتك أيها الداعيةُ في دعوتك التطهيرَ والتزكية أوَّلًا، والتعليمَ والتذكير ثانيًا، فلا خيرَ في علمٍ بلا تربية."
@@ -75,25 +87,30 @@
     {
       "id": 5013,
       "reference": "80:5-7",
-      "surah": 80,
-      "ayah_from": 5,
-      "ayah_to": 7,
-      "partial": false,
       "ayahs": [
         {
-          "number": 5,
-          "text": "أَمَّا مَنِ ٱسۡتَغۡنَىٰ"
+          "ayah_key": "80:5",
+          "surah_number": 80,
+          "ayah_number": 5,
+          "text": "أَمَّا مَنِ ٱسۡتَغۡنَىٰ",
+          "is_complete": true
         },
         {
-          "number": 6,
-          "text": "فَأَنتَ لَهُۥ تَصَدَّىٰ"
+          "ayah_key": "80:6",
+          "surah_number": 80,
+          "ayah_number": 6,
+          "text": "فَأَنتَ لَهُۥ تَصَدَّىٰ",
+          "is_complete": true
         },
         {
-          "number": 7,
-          "text": "وَمَا عَلَيۡكَ أَلَّا يَزَّكَّىٰ"
+          "ayah_key": "80:7",
+          "surah_number": 80,
+          "ayah_number": 7,
+          "text": "وَمَا عَلَيۡكَ أَلَّا يَزَّكَّىٰ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "تَصَدَّىٰ",
           "meaning": "تتعَرَّضُ له، مُقبِلًا عليه."
@@ -110,25 +127,30 @@
     {
       "id": 5014,
       "reference": "80:8-10",
-      "surah": 80,
-      "ayah_from": 8,
-      "ayah_to": 10,
-      "partial": false,
       "ayahs": [
         {
-          "number": 8,
-          "text": "وَأَمَّا مَن جَآءَكَ يَسۡعَىٰ"
+          "ayah_key": "80:8",
+          "surah_number": 80,
+          "ayah_number": 8,
+          "text": "وَأَمَّا مَن جَآءَكَ يَسۡعَىٰ",
+          "is_complete": true
         },
         {
-          "number": 9,
-          "text": "وَهُوَ يَخۡشَىٰ"
+          "ayah_key": "80:9",
+          "surah_number": 80,
+          "ayah_number": 9,
+          "text": "وَهُوَ يَخۡشَىٰ",
+          "is_complete": true
         },
         {
-          "number": 10,
-          "text": "فَأَنتَ عَنۡهُ تَلَهَّىٰ"
+          "ayah_key": "80:10",
+          "surah_number": 80,
+          "ayah_number": 10,
+          "text": "فَأَنتَ عَنۡهُ تَلَهَّىٰ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "حذار أن تصرفَ وجهك عمَّن أقبل إلى العلم مبادرًا إلى الهداية، ولكن امنَحه من اهتمامك أضعافَ ما ترى من اهتمامه."
       ],
@@ -139,21 +161,23 @@
     {
       "id": 5015,
       "reference": "80:11-12",
-      "surah": 80,
-      "ayah_from": 11,
-      "ayah_to": 12,
-      "partial": false,
       "ayahs": [
         {
-          "number": 11,
-          "text": "كَلَّآ إِنَّهَا تَذۡكِرَةࣱ"
+          "ayah_key": "80:11",
+          "surah_number": 80,
+          "ayah_number": 11,
+          "text": "كَلَّآ إِنَّهَا تَذۡكِرَةࣱ",
+          "is_complete": true
         },
         {
-          "number": 12,
-          "text": "فَمَن شَآءَ ذَكَرَهُۥ"
+          "ayah_key": "80:12",
+          "surah_number": 80,
+          "ayah_number": 12,
+          "text": "فَمَن شَآءَ ذَكَرَهُۥ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "مواعظ القرآن نافعةٌ لكلِّ من تجرَّد عن حظوظ النفس والعِناد والمكابرة، فمَن لم يتَّعظ بها فلأنه لم يشأ أن يتَّعظ، ويا له من محروم!"
       ],
@@ -164,21 +188,23 @@
     {
       "id": 5016,
       "reference": "80:13-14",
-      "surah": 80,
-      "ayah_from": 13,
-      "ayah_to": 14,
-      "partial": false,
       "ayahs": [
         {
-          "number": 13,
-          "text": "فِي صُحُفࣲ مُّكَرَّمَةࣲ"
+          "ayah_key": "80:13",
+          "surah_number": 80,
+          "ayah_number": 13,
+          "text": "فِي صُحُفࣲ مُّكَرَّمَةࣲ",
+          "is_complete": true
         },
         {
-          "number": 14,
-          "text": "مَّرۡفُوعَةࣲ مُّطَهَّرَةِۭ"
+          "ayah_key": "80:14",
+          "surah_number": 80,
+          "ayah_number": 14,
+          "text": "مَّرۡفُوعَةࣲ مُّطَهَّرَةِۭ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "إن حظَّك أيها المسلمُ من الرفعة والطُّهر بقدر حظِّك من كتاب الله تعالى، وإن الله ليرفعُ بالقرآن أقوامًا ويضعُ به أقوامًا."
       ],
@@ -189,21 +215,23 @@
     {
       "id": 5017,
       "reference": "80:15-16",
-      "surah": 80,
-      "ayah_from": 15,
-      "ayah_to": 16,
-      "partial": false,
       "ayahs": [
         {
-          "number": 15,
-          "text": "بِأَيۡدِي سَفَرَةࣲ"
+          "ayah_key": "80:15",
+          "surah_number": 80,
+          "ayah_number": 15,
+          "text": "بِأَيۡدِي سَفَرَةࣲ",
+          "is_complete": true
         },
         {
-          "number": 16,
-          "text": "كِرَامِۭ بَرَرَةࣲ"
+          "ayah_key": "80:16",
+          "surah_number": 80,
+          "ayah_number": 16,
+          "text": "كِرَامِۭ بَرَرَةࣲ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "هذه صفاتُ حمَلة القرآن من الملائكة الكرام، وما أحراكَ يا حافظَ القرآن أن تكونَ مطهَّرًا في أخلاقكْ، بارًّا في فِعالكْ."
       ],
@@ -214,25 +242,30 @@
     {
       "id": 5018,
       "reference": "80:17-19",
-      "surah": 80,
-      "ayah_from": 17,
-      "ayah_to": 19,
-      "partial": false,
       "ayahs": [
         {
-          "number": 17,
-          "text": "قُتِلَ ٱلۡإِنسَٰنُ مَآ أَكۡفَرَهُۥ"
+          "ayah_key": "80:17",
+          "surah_number": 80,
+          "ayah_number": 17,
+          "text": "قُتِلَ ٱلۡإِنسَٰنُ مَآ أَكۡفَرَهُۥ",
+          "is_complete": true
         },
         {
-          "number": 18,
-          "text": "مِنۡ أَيِّ شَيۡءٍ خَلَقَهُۥ"
+          "ayah_key": "80:18",
+          "surah_number": 80,
+          "ayah_number": 18,
+          "text": "مِنۡ أَيِّ شَيۡءٍ خَلَقَهُۥ",
+          "is_complete": true
         },
         {
-          "number": 19,
-          "text": "مِن نُّطۡفَةٍ خَلَقَهُۥ فَقَدَّرَهُۥ"
+          "ayah_key": "80:19",
+          "surah_number": 80,
+          "ayah_number": 19,
+          "text": "مِن نُّطۡفَةٍ خَلَقَهُۥ فَقَدَّرَهُۥ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "مَآ أَكۡفَرَهُۥ",
           "meaning": "ما أشَدَّ كُفرَه!"
@@ -248,25 +281,30 @@
     {
       "id": 5019,
       "reference": "80:20-22",
-      "surah": 80,
-      "ayah_from": 20,
-      "ayah_to": 22,
-      "partial": false,
       "ayahs": [
         {
-          "number": 20,
-          "text": "ثُمَّ ٱلسَّبِيلَ يَسَّرَهُۥ"
+          "ayah_key": "80:20",
+          "surah_number": 80,
+          "ayah_number": 20,
+          "text": "ثُمَّ ٱلسَّبِيلَ يَسَّرَهُۥ",
+          "is_complete": true
         },
         {
-          "number": 21,
-          "text": "ثُمَّ أَمَاتَهُۥ فَأَقۡبَرَهُۥ"
+          "ayah_key": "80:21",
+          "surah_number": 80,
+          "ayah_number": 21,
+          "text": "ثُمَّ أَمَاتَهُۥ فَأَقۡبَرَهُۥ",
+          "is_complete": true
         },
         {
-          "number": 22,
-          "text": "ثُمَّ إِذَا شَآءَ أَنشَرَهُۥ"
+          "ayah_key": "80:22",
+          "surah_number": 80,
+          "ayah_number": 22,
+          "text": "ثُمَّ إِذَا شَآءَ أَنشَرَهُۥ",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "أَنشَرَهُۥ",
           "meaning": "أحياه."
@@ -282,17 +320,16 @@
     {
       "id": 5020,
       "reference": "80:23",
-      "surah": 80,
-      "ayah_from": 23,
-      "ayah_to": 23,
-      "partial": false,
       "ayahs": [
         {
-          "number": 23,
-          "text": "كَلَّا لَمَّا يَقۡضِ مَآ أَمَرَهُۥ"
+          "ayah_key": "80:23",
+          "surah_number": 80,
+          "ayah_number": 23,
+          "text": "كَلَّا لَمَّا يَقۡضِ مَآ أَمَرَهُۥ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "يرحل الخلقُ عن الدنيا ولم يقضوا حقَّ الله عليهم مهما اجتهدوا؛ لأنَّ حقَّه أعظمُ من أن يُطيقَ الوفاءَ به أحد، فكيف بمَن تهاون في حقِّ الله أصلًا؟"
       ],
@@ -303,45 +340,65 @@
     {
       "id": 5021,
       "reference": "80:24-31",
-      "surah": 80,
-      "ayah_from": 24,
-      "ayah_to": 31,
-      "partial": false,
       "ayahs": [
         {
-          "number": 24,
-          "text": "فَلۡيَنظُرِ ٱلۡإِنسَٰنُ إِلَىٰ طَعَامِهِۦٓ"
+          "ayah_key": "80:24",
+          "surah_number": 80,
+          "ayah_number": 24,
+          "text": "فَلۡيَنظُرِ ٱلۡإِنسَٰنُ إِلَىٰ طَعَامِهِۦٓ",
+          "is_complete": true
         },
         {
-          "number": 25,
-          "text": "أَنَّا صَبَبۡنَا ٱلۡمَآءَ صَبࣰّا"
+          "ayah_key": "80:25",
+          "surah_number": 80,
+          "ayah_number": 25,
+          "text": "أَنَّا صَبَبۡنَا ٱلۡمَآءَ صَبࣰّا",
+          "is_complete": true
         },
         {
-          "number": 26,
-          "text": "ثُمَّ شَقَقۡنَا ٱلۡأَرۡضَ شَقࣰّا"
+          "ayah_key": "80:26",
+          "surah_number": 80,
+          "ayah_number": 26,
+          "text": "ثُمَّ شَقَقۡنَا ٱلۡأَرۡضَ شَقࣰّا",
+          "is_complete": true
         },
         {
-          "number": 27,
-          "text": "فَأَنۢبَتۡنَا فِيهَا حَبࣰّا"
+          "ayah_key": "80:27",
+          "surah_number": 80,
+          "ayah_number": 27,
+          "text": "فَأَنۢبَتۡنَا فِيهَا حَبࣰّا",
+          "is_complete": true
         },
         {
-          "number": 28,
-          "text": "وَعِنَبࣰا وَقَضۡبࣰا"
+          "ayah_key": "80:28",
+          "surah_number": 80,
+          "ayah_number": 28,
+          "text": "وَعِنَبࣰا وَقَضۡبࣰا",
+          "is_complete": true
         },
         {
-          "number": 29,
-          "text": "وَزَيۡتُونࣰا وَنَخۡلࣰا"
+          "ayah_key": "80:29",
+          "surah_number": 80,
+          "ayah_number": 29,
+          "text": "وَزَيۡتُونࣰا وَنَخۡلࣰا",
+          "is_complete": true
         },
         {
-          "number": 30,
-          "text": "وَحَدَآئِقَ غُلۡبࣰا"
+          "ayah_key": "80:30",
+          "surah_number": 80,
+          "ayah_number": 30,
+          "text": "وَحَدَآئِقَ غُلۡبࣰا",
+          "is_complete": true
         },
         {
-          "number": 31,
-          "text": "وَفَٰكِهَةࣰ وَأَبࣰّا"
+          "ayah_key": "80:31",
+          "surah_number": 80,
+          "ayah_number": 31,
+          "text": "وَفَٰكِهَةࣰ وَأَبࣰّا",
+          "is_complete": true
         }
       ],
-      "meanings": [
+      "word_meanings": [
         {
           "word": "وَقَضۡبࣰا",
           "meaning": "عَلَفًا للدَّوابِّ."
@@ -366,17 +423,16 @@
     {
       "id": 5022,
       "reference": "80:32",
-      "surah": 80,
-      "ayah_from": 32,
-      "ayah_to": 32,
-      "partial": false,
       "ayahs": [
         {
-          "number": 32,
-          "text": "مَّتَٰعࣰا لَّكُمۡ وَلِأَنۡعَٰمِكُمۡ"
+          "ayah_key": "80:32",
+          "surah_number": 80,
+          "ayah_number": 32,
+          "text": "مَّتَٰعࣰا لَّكُمۡ وَلِأَنۡعَٰمِكُمۡ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "الدنيا متاعٌ تستوي فيه البهائمُ مع الناس، وإنما يمتاز الناسُ ويتفاضلون بصدق إيمانهِمْ، وتمام عبوديَّتهم لربِّهِمْ.",
         "يقينُك أيها العبدُ أن كلَّ ما تتقلَّب فيه من نعيم إنما خلقه الله لأجلك، يحملك على أن تجودَ من فضل الله على المحتاجين من خلقه."
@@ -388,17 +444,16 @@
     {
       "id": 5023,
       "reference": "80:33",
-      "surah": 80,
-      "ayah_from": 33,
-      "ayah_to": 33,
-      "partial": false,
       "ayahs": [
         {
-          "number": 33,
-          "text": "فَإِذَا جَآءَتِ ٱلصَّآخَّةُ"
+          "ayah_key": "80:33",
+          "surah_number": 80,
+          "ayah_number": 33,
+          "text": "فَإِذَا جَآءَتِ ٱلصَّآخَّةُ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "كلُّ الضَّجيج الذي يملأ العالمَ سيذهب هباءً، ويُصيخ الناس لصوتٍ واحد مَهول يملأ قلوبهم فزعًا ورعبًا، فاللهُمَّ لطفَكَ لطفَك."
       ],
@@ -409,29 +464,37 @@
     {
       "id": 5024,
       "reference": "80:34-37",
-      "surah": 80,
-      "ayah_from": 34,
-      "ayah_to": 37,
-      "partial": false,
       "ayahs": [
         {
-          "number": 34,
-          "text": "يَوۡمَ يَفِرُّ ٱلۡمَرۡءُ مِنۡ أَخِيهِ"
+          "ayah_key": "80:34",
+          "surah_number": 80,
+          "ayah_number": 34,
+          "text": "يَوۡمَ يَفِرُّ ٱلۡمَرۡءُ مِنۡ أَخِيهِ",
+          "is_complete": true
         },
         {
-          "number": 35,
-          "text": "وَأُمِّهِۦ وَأَبِيهِ"
+          "ayah_key": "80:35",
+          "surah_number": 80,
+          "ayah_number": 35,
+          "text": "وَأُمِّهِۦ وَأَبِيهِ",
+          "is_complete": true
         },
         {
-          "number": 36,
-          "text": "وَصَٰحِبَتِهِۦ وَبَنِيهِ"
+          "ayah_key": "80:36",
+          "surah_number": 80,
+          "ayah_number": 36,
+          "text": "وَصَٰحِبَتِهِۦ وَبَنِيهِ",
+          "is_complete": true
         },
         {
-          "number": 37,
-          "text": "لِكُلِّ ٱمۡرِيࣲٕ مِّنۡهُمۡ يَوۡمَئِذࣲ شَأۡنࣱ يُغۡنِيهِ"
+          "ayah_key": "80:37",
+          "surah_number": 80,
+          "ayah_number": 37,
+          "text": "لِكُلِّ ٱمۡرِيࣲٕ مِّنۡهُمۡ يَوۡمَئِذࣲ شَأۡنࣱ يُغۡنِيهِ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "قال قَتادة: (ليس شيءٌ أشدُّ على الإنسان يومَ القيامة من أن يرى مَن يعرفه؛ مخافةَ أن يكونَ يطلبه بمَظلَمة).",
         "أيُّ شأنٍ فظيع هذا الذي يشغَلُ المرءَ عن فِلذات أكباده ومُهجة روحه، أليس حريًّا بنا أن نعملَ له عسانا أن نأمنَ من فزعه، وننجو من هَوله."
@@ -443,21 +506,23 @@
     {
       "id": 5025,
       "reference": "80:38-39",
-      "surah": 80,
-      "ayah_from": 38,
-      "ayah_to": 39,
-      "partial": false,
       "ayahs": [
         {
-          "number": 38,
-          "text": "وُجُوهࣱ يَوۡمَئِذࣲ مُّسۡفِرَةࣱ"
+          "ayah_key": "80:38",
+          "surah_number": 80,
+          "ayah_number": 38,
+          "text": "وُجُوهࣱ يَوۡمَئِذࣲ مُّسۡفِرَةࣱ",
+          "is_complete": true
         },
         {
-          "number": 39,
-          "text": "ضَاحِكَةࣱ مُّسۡتَبۡشِرَةࣱ"
+          "ayah_key": "80:39",
+          "surah_number": 80,
+          "ayah_number": 39,
+          "text": "ضَاحِكَةࣱ مُّسۡتَبۡشِرَةࣱ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "أنوار التوحيد والإيمان تشرقُ في وجوه أهلها وتضيء، بهجةً وحُبورا، وسعادةً وسُرورا.",
         "خافوا في الدنيا من ثِقَل الذنوب، وأقضَّ مضاجعَهم فيها الاستعدادُ ليوم الحساب، فانقلب خوفُهم فرحًا، وحزنهم بِشرًا وضحكًا."
@@ -469,25 +534,30 @@
     {
       "id": 5026,
       "reference": "80:40-42",
-      "surah": 80,
-      "ayah_from": 40,
-      "ayah_to": 42,
-      "partial": false,
       "ayahs": [
         {
-          "number": 40,
-          "text": "وَوُجُوهࣱ يَوۡمَئِذٍ عَلَيۡهَا غَبَرَةࣱ"
+          "ayah_key": "80:40",
+          "surah_number": 80,
+          "ayah_number": 40,
+          "text": "وَوُجُوهࣱ يَوۡمَئِذٍ عَلَيۡهَا غَبَرَةࣱ",
+          "is_complete": true
         },
         {
-          "number": 41,
-          "text": "تَرۡهَقُهَا قَتَرَةٌ"
+          "ayah_key": "80:41",
+          "surah_number": 80,
+          "ayah_number": 41,
+          "text": "تَرۡهَقُهَا قَتَرَةٌ",
+          "is_complete": true
         },
         {
-          "number": 42,
-          "text": "أُوْلَٰٓئِكَ هُمُ ٱلۡكَفَرَةُ ٱلۡفَجَرَةُ"
+          "ayah_key": "80:42",
+          "surah_number": 80,
+          "ayah_number": 42,
+          "text": "أُوْلَٰٓئِكَ هُمُ ٱلۡكَفَرَةُ ٱلۡفَجَرَةُ",
+          "is_complete": true
         }
       ],
-      "meanings": [],
+      "word_meanings": [],
       "reflections": [
         "أعمالهم المُظلمة في الدنيا غشِيَت وجوهَهُم في الآخرة فزادتها ذُلًّا وسوادًا، وشتَّان ما بين وجهٍ مُشرقٍ بالإيمانْ، ووجهٍ مُربدٍّ بالعصيانْ!",
         "يا لها من مفارقة؛ إنَّ هؤلاء الذين كانوا ذوي هيئاتٍ وجاهٍ ومالْ، مع خَواء قلوبهم من الإيمان والإحسان، انقلبوا بغضَبٍ من الله إلى أسوأ حالْ، وأخزى مآلْ!"
