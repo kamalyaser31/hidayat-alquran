@@ -5,6 +5,8 @@ The Arabic book **Hidayat Al-Quran Al-Karim** (هدايات القرآن الك�
 > [!NOTE]
 > The diacritics have not all been reviewed against the original yet, so small differences may remain.
 
+**Browse it before you download:** <https://kamalyaser31.github.io/hidayat-alquran/>
+
 ## Files
 
 | Path | Content |
@@ -17,6 +19,7 @@ The Arabic book **Hidayat Al-Quran Al-Karim** (هدايات القرآن الك�
 | `data/corrections.json` | Corrections the script applies |
 | `data/quote-review.json` | Quran quotes that differ in encoding or do not match the mushaf |
 | `schema.json` | JSON Schema, identical in the three book repositories |
+| `index.html`, `site/` | The browsing page; `app.js` and `style.css` are identical in the three repositories |
 | `scripts/` | `build.py` builds the data, `check.py` checks it, `check_word.py` checks the Word file |
 
 The original PDF (144 MB) is over GitHub's file size limit, so it is not included.
@@ -102,6 +105,8 @@ Open an issue with the printed page number or the verse number.
 > [!NOTE]
 > لم يُراجع التشكيل كله على الأصل بعد، فقد تبقى فيه فروق يسيرة.
 
+**تصفح البيانات قبل تنزيلها:** <https://kamalyaser31.github.io/hidayat-alquran/>
+
 ## الملفات
 
 | المسار | المحتوى |
@@ -114,6 +119,7 @@ Open an issue with the printed page number or the verse number.
 | `data/corrections.json` | التصحيحات التي يطبقها السكربت |
 | `data/quote-review.json` | اقتباسات قرآنية اختلف ترميزها أو لم تطابق المصحف |
 | `schema.json` | مخطط JSON Schema، وهو واحد في مستودعات الكتب الثلاثة |
+| `index.html` و`site/` | صفحة التصفح، وملفا `app.js` و`style.css` واحد في المستودعات الثلاثة |
 | `scripts/` | `build.py` للبناء، و`check.py` للفحص، و`check_word.py` لفحص ملف Word |
 
 ملف PDF الأصلي (144 ميجابايت) أكبر من حد GitHub للملف الواحد، فليس في المستودع.
