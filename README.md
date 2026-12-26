@@ -69,6 +69,10 @@ The original PDF (144 MB) is over GitHub's file size limit, so it is not include
 
 Hafs from Asim, Kufi verse numbering: King Fahd Complex text, version 3.0, obtained from [quran-text](https://github.com/quran-ws/quran-text). The source, version and SHA-256 fingerprints are at the head of each JSON data file. Display it with the font in `sources/UthmanicHafs-v-3.0.zip`; some marks may look wrong in other fonts.
 
+### Comparing with another text
+
+A letter-by-letter comparison with a Tanzil text reports differences that are only encoding. This text writes the tanween as `U+08F0`–`U+08F2` where Tanzil often has `U+064B`–`U+064D`, and the sukun as `U+06E1` where Tanzil has `U+0652`. Other marks, and some letters and spaces, differ too. Before comparing, remove the marks, the tatweel, the separate hamza and the spaces, and unify the forms of alef, yeh and waw. Tested on the 6,235 verses recorded whole (all but 2:282, which is split) against the Tanzil text from alquran.cloud, this leaves 114: 112 where that text puts the basmala inside the first verse, and 12:39 and 12:41, where it writes one more letter.
+
 ## Build and check
 
 ```bash
@@ -88,6 +92,10 @@ Do not edit the JSON by hand: correct the book text or `data/corrections.json`, 
 ## Reporting an error
 
 Open an issue with the printed page number or the verse number.
+
+## Rights
+
+All rights in the book belong to its owners. The work here is limited to transcription and technical preparation.
 
 ## Developer
 
@@ -173,6 +181,10 @@ Open an issue with the printed page number or the verse number.
 
 يحتاج هذا النص إلى خط المجمع المرفق في `sources/UthmanicHafs-v-3.0.zip`، فقد لا تظهر بعض علاماته صحيحة في الخطوط الأخرى.
 
+### المقارنة بنص آخر
+
+من قارن هذا النص بنص تنزيل حرفًا بحرف وجد فروقًا سببها الترميز وحده. فالتنوين هنا `U+08F0` إلى `U+08F2`، وكثيرًا ما يكون في تنزيل `U+064B` إلى `U+064D`، والسكون هنا `U+06E1` وهناك `U+0652`. وتختلف كذلك علامات أخرى وبعض الحروف والمسافات. فقبل المقارنة احذف العلامات والتطويل والهمزة المفردة والمسافات، ووحّد صور الألف والياء والواو. وقد جُرّب ذلك على نص تنزيل من alquran.cloud في 6,235 آية، وهي الآيات كلها إلا 2:282 لأنها مقسومة، فبقيت 114 آية: 112 أُدرجت فيها البسملة أول السورة، والآيتان 12:39 و12:41 وفيهما هناك حرف زائد.
+
 ## البناء والفحص
 
 ```bash
@@ -192,6 +204,10 @@ python scripts/check_word.py   # ملف Word مقابل نص الكتاب، وي
 ## الإبلاغ عن خطأ
 
 افتح بلاغًا (Issue) واذكر رقم الصفحة المطبوع أو رقم الآية.
+
+## الحقوق
+
+حقوق الكتاب محفوظة لأصحابه، والعمل هنا مقصور على التفريغ والتهيئة التقنية.
 
 ## المطور
 
